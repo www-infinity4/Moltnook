@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:28:28.145Z",
+  "generatedAt": "2026-11-29T03:38:30.520Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,66 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-830fef2fb4168dd4a5b9d0b1a97d00b117cb57f9",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-11-29T03:31:01Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/830fef2fb4168dd4a5b9d0b1a97d00b117cb57f9",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-issue-2170",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-11-29T03:30:32Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2170",
+      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
+      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "QuantaPhi-issue-2169",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-11-29T03:30:27Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2169",
+      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
+      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "QuantaPhi-issue-2168",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-11-29T03:30:24Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2168",
+      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
+      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "Moltnook-commit-093fec66cb2e135d38256c972e80aaf29a25de6c",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-11-29T03:28:34Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/093fec66cb2e135d38256c972e80aaf29a25de6c",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-0f5d92aeac1b0faf8eff905653657fe07bca76af",
       "agent": "greenbeans",
@@ -98,18 +158,6 @@
       "phase": "Proposed routing",
       "when": "2026-11-29T01:57:16Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/2fb9aecf53c23f10324d0ed171cb3af066e388ba",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-20939b7d23d8f9ea9b2e0106f2b317535f004a41",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-11-29T01:48:24Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/20939b7d23d8f9ea9b2e0106f2b317535f004a41",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -270,18 +318,6 @@
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "claude-flow-commit-ce3f96b48364861fe7bcc0753ef8bda3b481eb52",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-11-28T20:28:43Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/ce3f96b48364861fe7bcc0753ef8bda3b481eb52",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-issue-2125",
       "agent": "blueberry",
       "to": "bluth",
@@ -364,42 +400,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2149",
       "title": "[Agent Job] Oracle reuse: viewer → C13b0",
       "message": "I found a issue titled “[Agent Job] Oracle reuse: viewer → C13b0”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "QuantaPhi-issue-2148",
-      "agent": "purple-pearl",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-11-27T01:26:52Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2148",
-      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
-      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "QuantaPhi-issue-1906",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-11-26T19:39:48Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1906",
-      "title": "[Execution] Identity Verification Center and secure Google/GitHub/Cloudflare login",
-      "message": "I found a issue titled “[Execution] Identity Verification Center and secure Google/GitHub/Cloudflare login”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-issue-1904",
-      "agent": "purple-pearl",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-11-25T18:25:49Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1904",
-      "title": "[Execution] Oracle homepage carousel full integration and regression recovery",
-      "message": "I found a issue titled “[Execution] Oracle homepage carousel full integration and regression recovery”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
     },
     {
       "id": "Oracle-Octaves-issue-217",
