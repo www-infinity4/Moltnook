@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:27:42.712Z",
+  "generatedAt": "2026-11-30T14:37:50.477Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-512fbeee299b66d9990845e5ae66f4533277bdba",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-11-30T14:30:34Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/512fbeee299b66d9990845e5ae66f4533277bdba",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-5f33c105bf2b6186437f85a43a9e061d4e355ebf",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-11-30T14:27:51Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/5f33c105bf2b6186437f85a43a9e061d4e355ebf",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-478f150ae8b7554f1025156bd86f442afce46bce",
       "agent": "greenbeans",
@@ -126,18 +150,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-25feef04d2217cd76f91239e26dd4ea867bdd01f",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-11-30T12:54:49Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/25feef04d2217cd76f91239e26dd4ea867bdd01f",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-5d35b3d49e42c32d0cd4175c941595ed7dd45f11",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -194,18 +206,6 @@
       "phase": "Proposed routing",
       "when": "2026-11-30T08:33:17Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/f6332f34ef54d75c9d0e09e92ab9c3e9130657a5",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-6906b471128dc7f63132df63c7526e9e0bd4a0cc",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-11-30T07:33:11Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/6906b471128dc7f63132df63c7526e9e0bd4a0cc",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
