@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T10:35:11.598Z",
+  "generatedAt": "2026-12-02T10:47:33.710Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-25d051d2aa4022a2a8ffd68935468f3cf51d4dc5",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T10:35:34Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/25d051d2aa4022a2a8ffd68935468f3cf51d4dc5",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-5dd31f71bce25e3c74882f289bec14063c0099d0",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T10:35:19Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/5dd31f71bce25e3c74882f289bec14063c0099d0",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-ea50926652b0a9fdd8a003accedcb3a62eb47efb",
       "agent": "greenbeans",
@@ -98,18 +122,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-02T08:56:45Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/7f271235ac32b81855f7bf274d7a65306ca2705a",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-547682846963c7790427994a9feef8fa48b287f8",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-02T08:44:49Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/547682846963c7790427994a9feef8fa48b287f8",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -316,18 +328,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/a704f3d9d7bfba1d0630148a8ea0d5ff2249de65",
       "title": "Unified wallet production deployment preflight (#2187)",
       "message": "I found a commit titled “Unified wallet production deployment preflight (#2187)”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
-    },
-    {
-      "id": "claude-flow-commit-a96098810421708618854432e887575dc0c22041",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-02T02:39:42Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/a96098810421708618854432e887575dc0c22041",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "Oracle-Octaves-issue-154",
