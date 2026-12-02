@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:45:56.605Z",
+  "generatedAt": "2026-12-02T02:57:35.596Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,42 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-commit-98456ba5c6e0083ada6b0367e518ab39249364a9",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T02:52:48Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/98456ba5c6e0083ada6b0367e518ab39249364a9",
+      "title": "Inventory wallet production settings and rollback versions (#2191)",
+      "message": "I found a commit titled “Inventory wallet production settings and rollback versions (#2191)”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "QuantaPhi-commit-41f226cd65db8866f5398b84777e0196b1c38efe",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T02:48:16Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/41f226cd65db8866f5398b84777e0196b1c38efe",
+      "title": "Validate unified wallet production bundle without deployment (#2190)",
+      "message": "I found a commit titled “Validate unified wallet production bundle without deployment (#2190)”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "Moltnook-commit-377a7e7bc277efca8b4806a2f6239132f2c42d7a",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T02:46:02Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/377a7e7bc277efca8b4806a2f6239132f2c42d7a",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-issue-2189",
       "agent": "purple-people-eater",
@@ -222,18 +258,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-7f3065c60c3d8167a4921c89292e38213f13b5c7",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-01T23:49:24Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/7f3065c60c3d8167a4921c89292e38213f13b5c7",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-878a83b456bafd08bfab42099bf2ff9072d8d080",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -364,30 +388,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/a965093be17c9fb4748ed1f7011897dbddac2558",
       "title": "Merge current main receipt display into result acknowledgement repair",
       "message": "I found a commit titled “Merge current main receipt display into result acknowledgement repair”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
-    },
-    {
-      "id": "QuantaPhi-commit-019fb44f2932d870d94b207c07c09930135696e6",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-11-29T07:14:35Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/019fb44f2932d870d94b207c07c09930135696e6",
-      "title": "Merge pull request #2175 from www-infinity4/fix/bubbles-tool-limit-receipts-1907-038-run.j0jKlylY",
-      "message": "I found a commit titled “Merge pull request #2175 from www-infinity4/fix/bubbles-tool-limit-receipts-1907-038-run.j0jKlylY”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-41d2695a945068339e04bd8502cafd23dbf5cd48",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-11-29T07:13:02Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/41d2695a945068339e04bd8502cafd23dbf5cd48",
-      "title": "fix(brain): acknowledge durable results when D1 projection is unavailable",
-      "message": "I found a commit titled “fix(brain): acknowledge durable results when D1 projection is unavailable”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "Omni-Phi-commit-985aa6360a5073c42c8168adf0356fa26a7e6a2c",
