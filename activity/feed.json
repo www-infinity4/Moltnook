@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T00:43:23.330Z",
+  "generatedAt": "2026-12-02T01:10:51.945Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -18,16 +18,52 @@
   "failures": [],
   "items": [
     {
+      "id": "Oracle-Octaves-issue-154",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "Oracle-Octaves",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T01:02:17Z",
+      "url": "https://github.com/www-infinity4/Oracle-Octaves/issues/154",
+      "title": "[Agent Job] Oracle Octaves visual + development audit: litellm",
+      "message": "I found a issue titled “[Agent Job] Oracle Octaves visual + development audit: litellm”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "claude-flow-commit-bfcae19807f570517c20f5d9d1f7513910be4689",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T00:59:19Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/bfcae19807f570517c20f5d9d1f7513910be4689",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
       "id": "QuantaPhi-issue-1296",
       "agent": "blueberry",
       "to": "bluth",
       "project": "QuantaPhi",
       "kind": "issue",
       "phase": "Proposed routing",
-      "when": "2026-12-02T00:41:46Z",
+      "when": "2026-12-02T00:46:05Z",
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/1296",
       "title": "Bubbles Personal Context first-step iteration receipts and Bubbles Bits wallet integration",
       "message": "I found a issue titled “Bubbles Personal Context first-step iteration receipts and Bubbles Bits wallet integration”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "Moltnook-commit-c7cc8d382e47ca7e358b35fc59a6f85b8a31bb31",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-02T00:43:29Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/c7cc8d382e47ca7e358b35fc59a6f85b8a31bb31",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-1907",
@@ -126,18 +162,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-573c85df9d51b72825d2a1fcc2b16a5d2d789f2b",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-01T22:40:34Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/573c85df9d51b72825d2a1fcc2b16a5d2d789f2b",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-a8c3af3175ea333c614afa1895505498016c4277",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -194,18 +218,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-01T18:39:45Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/01230ebdb11dc4ceed54e4f9e6cfefd5314053e2",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-299b66583c5dd48c5d9ea1ad21f67f02d9a5de8d",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-01T17:34:25Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/299b66583c5dd48c5d9ea1ad21f67f02d9a5de8d",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -496,18 +508,6 @@
       "url": "https://github.com/www-infinity4/Oracle-Octaves/issues/30",
       "title": "[Agent Job] Moltnook · failed-workflow",
       "message": "I found a issue titled “[Agent Job] Moltnook · failed-workflow”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Oracle-Octaves-issue-211",
-      "agent": "naked-gold-digger",
-      "to": "gold-diggers-ink",
-      "project": "Oracle-Octaves",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-11-21T03:28:09Z",
-      "url": "https://github.com/www-infinity4/Oracle-Octaves/issues/211",
-      "title": "[Agent Job] Bitcoin-Crusher · failed-workflow",
-      "message": "I found a issue titled “[Agent Job] Bitcoin-Crusher · failed-workflow”. Collect independent, attributable sources before the writer drafts anything. Research does not publish or trade."
     },
     {
       "id": "News-Phi-commit-e2a218fd31e675dcfe455b4cf85fe43f34f3f8b6",
