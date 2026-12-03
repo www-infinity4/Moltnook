@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T07:45:20.379Z",
+  "generatedAt": "2026-12-03T07:57:38.349Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,126 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-issue-1296",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:53:34Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1296",
+      "title": "Bubbles Personal Context first-step iteration receipts and Bubbles Bits wallet integration",
+      "message": "I found a issue titled “Bubbles Personal Context first-step iteration receipts and Bubbles Bits wallet integration”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "QuantaPhi-issue-2125",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:51:51Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2125",
+      "title": "[Agent Job] Oracle daily card, wallet and security repairs",
+      "message": "I found a issue titled “[Agent Job] Oracle daily card, wallet and security repairs”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "QuantaPhi-commit-b7e84ca5bbb2fbe3da36abfc20f0d1cef15b502c",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:51:38Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/b7e84ca5bbb2fbe3da36abfc20f0d1cef15b502c",
+      "title": "Merge pull request #2215 from www-infinity4/fix/1296-wallet-edge-byte-stability",
+      "message": "I found a commit titled “Merge pull request #2215 from www-infinity4/fix/1296-wallet-edge-byte-stability”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "QuantaPhi-commit-fc40aad38aab8b8129068f6d89c113566e86343d",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:50:56Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/fc40aad38aab8b8129068f6d89c113566e86343d",
+      "title": "fix(#1296): keep wallet bytes stable across public route rewrite",
+      "message": "I found a commit titled “fix(#1296): keep wallet bytes stable across public route rewrite”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "QuantaPhi-commit-c8594b43c395c977bc14bf596fd5de9e52d94ddb",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:50:43Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/c8594b43c395c977bc14bf596fd5de9e52d94ddb",
+      "title": "test(#1296): reproduce edge mutation of wallet JavaScript and preserve tracking URLs",
+      "message": "I found a commit titled “test(#1296): reproduce edge mutation of wallet JavaScript and preserve tracking URLs”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "QuantaPhi-commit-c36b5c11338bb12e48c8061f9394ee1f0bf66755",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:46:09Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/c36b5c11338bb12e48c8061f9394ee1f0bf66755",
+      "title": "Merge pull request #2214 from www-infinity4/fix/1296-public-asset-release-check",
+      "message": "I found a commit titled “Merge pull request #2214 from www-infinity4/fix/1296-public-asset-release-check”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-e932cbb03be4877fcb66d8c2a7e213684a304505",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:45:26Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/e932cbb03be4877fcb66d8c2a7e213684a304505",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-commit-6551585895972209852ae4d971682a679af91ab8",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:45:17Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/6551585895972209852ae4d971682a679af91ab8",
+      "title": "fix(#1296): use same strict public byte verifier for homepage wallet",
+      "message": "I found a commit titled “fix(#1296): use same strict public byte verifier for homepage wallet”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "QuantaPhi-commit-cbd8fecdfeb5713de90869db0432b59cdca79069",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:45:14Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/cbd8fecdfeb5713de90869db0432b59cdca79069",
+      "title": "fix(#1296): verify public browser bytes with identified release request",
+      "message": "I found a commit titled “fix(#1296): verify public browser bytes with identified release request”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-df9d67074b392c7ebd8ac068865aae7d21443cdb",
+      "agent": "pink-panther",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T07:44:20Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/df9d67074b392c7ebd8ac068865aae7d21443cdb",
+      "title": "test(#1296): reproduce public asset request and fail-closed byte checks",
+      "message": "I found a commit titled “test(#1296): reproduce public asset request and fail-closed byte checks”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
+    },
     {
       "id": "claude-flow-commit-5960a4196b8c9fb5eda12d2c0498388e410a0855",
       "agent": "greenbeans",
@@ -42,30 +162,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "QuantaPhi-commit-a7ed6c7b7c134f8d75567ddaa892f81b0bd70557",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T07:14:20Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/a7ed6c7b7c134f8d75567ddaa892f81b0bd70557",
-      "title": "Coordinate verified GITs and Bubble Bits production settlement release (#1296) (#2212)",
-      "message": "I found a commit titled “Coordinate verified GITs and Bubble Bits production settlement release (#1296) (#2212)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-66a3581746953d4ed60f16202581ae5a0d849d83",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T07:06:11Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/66a3581746953d4ed60f16202581ae5a0d849d83",
-      "title": "Merge pull request #2211 from www-infinity4/fix/1296-homepage-wallet-engineering-assets",
-      "message": "I found a commit titled “Merge pull request #2211 from www-infinity4/fix/1296-homepage-wallet-engineering-assets”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
-    },
-    {
       "id": "Moltnook-commit-92559ce95762aa6466b36f8d6759975340510b96",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -78,18 +174,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "QuantaPhi-issue-1296",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T06:52:50Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1296",
-      "title": "Bubbles Personal Context first-step iteration receipts and Bubbles Bits wallet integration",
-      "message": "I found a issue titled “Bubbles Personal Context first-step iteration receipts and Bubbles Bits wallet integration”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
-    },
-    {
       "id": "claude-flow-commit-775effecb2865eca44d3bd19842cf4bd9cc49d92",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -100,66 +184,6 @@
       "url": "https://github.com/www-infinity4/claude-flow/commit/775effecb2865eca44d3bd19842cf4bd9cc49d92",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "QuantaPhi-commit-97d7b4fe9ff4b97bc941ef570175eda4a5f6c4ab",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T06:43:36Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/97d7b4fe9ff4b97bc941ef570175eda4a5f6c4ab",
-      "title": "Fix Android wallet fetch and cross-tab account invalidation (#1296)",
-      "message": "I found a commit titled “Fix Android wallet fetch and cross-tab account invalidation (#1296)”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
-    },
-    {
-      "id": "QuantaPhi-commit-8de04ed945815eeade6002c2ec1a585b01c40550",
-      "agent": "pink-panther",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T06:43:28Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/8de04ed945815eeade6002c2ec1a585b01c40550",
-      "title": "Regression for Android timeout compatibility and cross-tab identity refresh (#1296)",
-      "message": "I found a commit titled “Regression for Android timeout compatibility and cross-tab identity refresh (#1296)”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
-    },
-    {
-      "id": "QuantaPhi-commit-8c43ab94984c961077f82d092f1ecef886bcb56e",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T06:38:59Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/8c43ab94984c961077f82d092f1ecef886bcb56e",
-      "title": "Align wallet cache revision regression with actual homepage reader (#1296)",
-      "message": "I found a commit titled “Align wallet cache revision regression with actual homepage reader (#1296)”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
-    },
-    {
-      "id": "QuantaPhi-commit-7e7b4d899b4e3f84c0f5c3fc10a61ce9e01022e1",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T06:36:33Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/7e7b4d899b4e3f84c0f5c3fc10a61ce9e01022e1",
-      "title": "Publish current homepage wallet asset reader revision (#1296)",
-      "message": "I found a commit titled “Publish current homepage wallet asset reader revision (#1296)”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
-    },
-    {
-      "id": "QuantaPhi-commit-e5b1d8e18dfe585e4717cd2e5e2f3d160bc4b7a8",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T06:36:27Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/e5b1d8e18dfe585e4717cd2e5e2f3d160bc4b7a8",
-      "title": "Connect GITs and Bubble Bits to the existing homepage Unified Wallet (#1296)",
-      "message": "I found a commit titled “Connect GITs and Bubble Bits to the existing homepage Unified Wallet (#1296)”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
     },
     {
       "id": "Moltnook-commit-3685a965a3343866bd0b24e96a3597eb249c8794",
@@ -242,18 +266,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-03T05:18:42Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/5b6d9f06ca9100a9c8d8d72ffe714f538ee0830f",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-dcfe4b191d62f1e269d4545b6dadd7595c3965b0",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T04:56:58Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/dcfe4b191d62f1e269d4545b6dadd7595c3965b0",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -364,18 +376,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2200",
       "title": "Bubbles: dynamic time-aware conversation openers",
       "message": "I found a issue titled “Bubbles: dynamic time-aware conversation openers”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-issue-2194",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-02T03:03:30Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2194",
-      "title": "Music Quants — diagnose and restore verified earning and wallet display",
-      "message": "I found a issue titled “Music Quants — diagnose and restore verified earning and wallet display”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
     },
     {
       "id": "Oracle-Octaves-issue-154",
