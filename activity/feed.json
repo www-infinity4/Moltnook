@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T23:28:38.220Z",
+  "generatedAt": "2026-12-03T23:40:37.207Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-c806222d7ef33a24887ec8e5341a0c17c090e4f7",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T23:31:03Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/c806222d7ef33a24887ec8e5341a0c17c090e4f7",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-4ba14630e900551c1a38e9066992e400428a8ecb",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-03T23:28:44Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/4ba14630e900551c1a38e9066992e400428a8ecb",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-6d891f3e4ecd9ac9f5c43adb9a53412a17f92daa",
       "agent": "greenbeans",
@@ -234,18 +258,6 @@
       "message": "I found a issue titled “Developer carousel: real site-building Quick Cards in one dedicated section”. Determine the real task and identify the tool or specialist it needs before changing anything. Its closed state is recorded, but successful production behavior is not inferred."
     },
     {
-      "id": "Moltnook-commit-1a5a3fb63dd7e406229c5e65a56264134d161c06",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T21:42:16Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/1a5a3fb63dd7e406229c5e65a56264134d161c06",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-a8332018b1f710cece860ca67430d9eb1bd56fef",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -328,18 +340,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2217",
       "title": "[Agent Job] Oracle reuse: observer → Moltnook",
       "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "claude-flow-commit-70d75a6f619b9938ced663ce6fd47a28f68ad2f2",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-03T16:37:32Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/70d75a6f619b9938ced663ce6fd47a28f68ad2f2",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-2216",
