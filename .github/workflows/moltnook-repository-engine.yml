@@ -15,6 +15,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   execute:
+    env:
+      BRAIN_RUNNER_ORIGIN: ${{ vars.BRAIN_RUNNER_ORIGIN }}
     # Playwright's Chromium installer rejects ubuntu26.04-x64 on the latest runner.
     # Use the supported hosted image until the pinned Playwright version supports newer runners.
     runs-on: ubuntu-24.04
@@ -85,6 +87,7 @@ jobs:
           node --test agents/repository-engine/green-build-recovery.test.mjs
           node --test agents/repository-engine/source-drafts.test.mjs agents/repository-engine/module-syntax.test.mjs agents/repository-engine/exact-edit-anchors.test.mjs agents/repository-engine/context-windows.test.mjs agents/repository-engine/runner-window-replan.test.mjs
           node --test agents/repository-engine/auto-promote-reviewed.test.mjs
+          node --test agents/repository-engine/oracle-review-promoter.test.mjs
           node --check agents/repository-engine/auto-promote-reviewed.mjs
           node --test agents/repository-engine/oracle-style-contract.test.mjs
           node --check agents/repository-engine/context-windows.mjs
