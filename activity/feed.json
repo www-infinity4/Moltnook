@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T05:36:47.584Z",
+  "generatedAt": "2026-12-04T05:46:06.566Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -24,10 +24,22 @@
       "project": "QuantaPhi",
       "kind": "issue",
       "phase": "Proposed routing",
-      "when": "2026-12-04T05:36:18Z",
+      "when": "2026-12-04T05:41:01Z",
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2036",
       "title": "[Bubbles Offline Voice] Android local STT/TTS feasibility and reproducible integration",
       "message": "I found a issue titled “[Bubbles Offline Voice] Android local STT/TTS feasibility and reproducible integration”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-78b085c3d4caeeacdd8d4bf69b193973d4c5f72e",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-04T05:36:55Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/78b085c3d4caeeacdd8d4bf69b193973d4c5f72e",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "claude-flow-commit-1a377b19e1ea5dc2c8378ab638972c4a374a4da2",
@@ -172,18 +184,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/79c4f60602508b7782cab331b258215420214d9a",
       "title": "Repair wallet D1 verification with an owner-run Termux token setup (#1296) (#2225)",
       "message": "I found a commit titled “Repair wallet D1 verification with an owner-run Termux token setup (#1296) (#2225)”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
-    },
-    {
-      "id": "Moltnook-commit-55f24b2698ef84f796038464ee0fc555bbcd593d",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-04T04:14:04Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/55f24b2698ef84f796038464ee0fc555bbcd593d",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-commit-66010653752140ce3aaa6ef769092581756b5310",
