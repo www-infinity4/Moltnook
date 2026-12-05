@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T02:17:38.676Z",
+  "generatedAt": "2026-12-05T02:29:41.399Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -18,6 +18,54 @@
   "failures": [],
   "items": [
     {
+      "id": "QuantaPhi-commit-e0d01e91bb65d12997f1430e4385ec18f99ce5fe",
+      "agent": "pink-panther",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-05T02:20:41Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/e0d01e91bb65d12997f1430e4385ec18f99ce5fe",
+      "title": "Repair signed Bubbles conversation storage and diagnostics (#2174)",
+      "message": "I found a commit titled “Repair signed Bubbles conversation storage and diagnostics (#2174)”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
+    },
+    {
+      "id": "QuantaPhi-issue-1907",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-05T02:20:19Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1907",
+      "title": "[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work",
+      "message": "I found a issue titled “[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-439cf44aec1f1802a40fd52078e7859b2c19b9b5",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-05T02:17:47Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/439cf44aec1f1802a40fd52078e7859b2c19b9b5",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-commit-a57669360930b4c5d1c5180588b955bbabda588b",
+      "agent": "pink-panther",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-05T02:13:27Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/a57669360930b4c5d1c5180588b955bbabda588b",
+      "title": "Repair signed Bubbles transport using existing consent SQLite",
+      "message": "I found a commit titled “Repair signed Bubbles transport using existing consent SQLite”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
+    },
+    {
       "id": "Moltnook-commit-6d3dd277d1bec03a2496ae0440d3580d6ea06481",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -28,18 +76,6 @@
       "url": "https://github.com/www-infinity4/Moltnook/commit/6d3dd277d1bec03a2496ae0440d3580d6ea06481",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "QuantaPhi-issue-1907",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Observed closed",
-      "when": "2026-12-05T01:52:50Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1907",
-      "title": "[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work",
-      "message": "I found a issue titled “[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work”. Determine the real task and identify the tool or specialist it needs before changing anything. Its closed state is recorded, but successful production behavior is not inferred."
     },
     {
       "id": "QuantaPhi-commit-39f80ed56eee20e9353a712298105c3ad32b825f",
@@ -148,18 +184,6 @@
       "url": "https://github.com/www-infinity4/claude-flow/commit/dca4dd3de8f9b0c509a3df9f0a8773d3aaaad11a",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-802a837592d6094b6e267b4dd3035652a9aad256",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-05T00:31:36Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/802a837592d6094b6e267b4dd3035652a9aad256",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "claude-flow-commit-c8a9b7a3ab3cc6cac33d4c2547ce32a63c3b219a",
@@ -292,30 +316,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/66010653752140ce3aaa6ef769092581756b5310",
       "title": "Bubbles Watson compatibility #1907 (#2223)",
       "message": "I found a commit titled “Bubbles Watson compatibility #1907 (#2223)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-f1ab036ab07901f02f94b6361bccfbd0924e754b",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-04T03:26:25Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/f1ab036ab07901f02f94b6361bccfbd0924e754b",
-      "title": "Reconcile current GITs and Bubble Bits release preflight (#1296) (#2224)",
-      "message": "I found a commit titled “Reconcile current GITs and Bubble Bits release preflight (#1296) (#2224)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-79d6865d1f04bd3d7d19578f4c2ea265077429bc",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-04T02:44:20Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/79d6865d1f04bd3d7d19578f4c2ea265077429bc",
-      "title": "Bubbles #1907: verified owner inference on Watson account (#2222)",
-      "message": "I found a commit titled “Bubbles #1907: verified owner inference on Watson account (#2222)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "QuantaPhi-issue-2221",
