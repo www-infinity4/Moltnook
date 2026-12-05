@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T08:13:10.450Z",
+  "generatedAt": "2026-12-05T08:26:20.540Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,42 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-commit-f222dd0a4414ef07bff5e7f94ce047e7dc13c2bf",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-05T08:17:18Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/f222dd0a4414ef07bff5e7f94ce047e7dc13c2bf",
+      "title": "Merge pull request #2240 from www-infinity4/fix/1907-watson-brain-test-loader",
+      "message": "I found a commit titled “Merge pull request #2240 from www-infinity4/fix/1907-watson-brain-test-loader”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-b2346d38391f30ad0b070dad26b9252a5c8db9ce",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-05T08:15:10Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/b2346d38391f30ad0b070dad26b9252a5c8db9ce",
+      "title": "Complete Watson Brain test integration",
+      "message": "I found a commit titled “Complete Watson Brain test integration”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-fc6a6d1489625ed37a3188a82f0defde318821e4",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-05T08:13:17Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/fc6a6d1489625ed37a3188a82f0defde318821e4",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-commit-61fbe898c24c5f1a2d60ab18d2bf64251f27cc36",
       "agent": "purple-people-eater",
@@ -122,18 +158,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-05T06:55:03Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/e559cc0f98fdb47bd87797bf8ef294228609519f",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-96e1187b704bd2ce3debd15158878844d24602b1",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-05T06:45:49Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/96e1187b704bd2ce3debd15158878844d24602b1",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -268,30 +292,6 @@
       "url": "https://github.com/www-infinity4/claude-flow/commit/46508e4c9861204fa42bb168d71034b3d9e879d1",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "QuantaPhi-commit-e0d01e91bb65d12997f1430e4385ec18f99ce5fe",
-      "agent": "pink-panther",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-05T02:20:41Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/e0d01e91bb65d12997f1430e4385ec18f99ce5fe",
-      "title": "Repair signed Bubbles conversation storage and diagnostics (#2174)",
-      "message": "I found a commit titled “Repair signed Bubbles conversation storage and diagnostics (#2174)”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
-    },
-    {
-      "id": "QuantaPhi-commit-a57669360930b4c5d1c5180588b955bbabda588b",
-      "agent": "pink-panther",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-05T02:13:27Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/a57669360930b4c5d1c5180588b955bbabda588b",
-      "title": "Repair signed Bubbles transport using existing consent SQLite",
-      "message": "I found a commit titled “Repair signed Bubbles transport using existing consent SQLite”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
     },
     {
       "id": "claude-flow-commit-d9a553447e1da1c1777a61d3a8bd4905b8fd035b",
