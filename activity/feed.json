@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T07:24:49.877Z",
+  "generatedAt": "2026-12-06T07:35:50.376Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-f0b6abc7d4b94d9ce597a761462eb0827df21265",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-06T07:28:25Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/f0b6abc7d4b94d9ce597a761462eb0827df21265",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-d13be935f0aac7a6abed82f93a1c2f05b45f2fb5",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-06T07:24:56Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/d13be935f0aac7a6abed82f93a1c2f05b45f2fb5",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-cc464e60db4b99f78d27384ffd3ea916169866ac",
       "agent": "greenbeans",
@@ -112,18 +136,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/1904",
       "title": "[Execution] Oracle homepage carousel full integration and regression recovery",
       "message": "I found a issue titled “[Execution] Oracle homepage carousel full integration and regression recovery”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "Moltnook-commit-530ae11eed98e13d80c9b8d6fb454dff5bd4b2a9",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-06T05:45:01Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/530ae11eed98e13d80c9b8d6fb454dff5bd4b2a9",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-1907",
@@ -242,18 +254,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-06T01:28:25Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/96147c46b56293a018b3faf3238cf97761433341",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-697c0116374b6c5314c3905983442c03e1c855dc",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-06T00:47:44Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/697c0116374b6c5314c3905983442c03e1c855dc",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
