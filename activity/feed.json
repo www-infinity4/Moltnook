@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T05:10:48.904Z",
+  "generatedAt": "2026-12-06T05:24:46.230Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -18,16 +18,64 @@
   "failures": [],
   "items": [
     {
+      "id": "QuantaPhi-issue-2125",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-06T05:22:54Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2125",
+      "title": "[Agent Job] Oracle daily card, wallet and security repairs",
+      "message": "I found a issue titled “[Agent Job] Oracle daily card, wallet and security repairs”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
       "id": "QuantaPhi-issue-1907",
       "agent": "purple-people-eater",
       "to": "bluth",
       "project": "QuantaPhi",
       "kind": "issue",
       "phase": "Proposed routing",
-      "when": "2026-12-06T04:55:25Z",
+      "when": "2026-12-06T05:18:13Z",
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/1907",
       "title": "[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work",
       "message": "I found a issue titled “[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-dbf89c67c65b1c24af337dfe2548c0fac7dc90d7",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-06T05:13:21Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/dbf89c67c65b1c24af337dfe2548c0fac7dc90d7",
+      "title": "Merge pull request #2245 from www-infinity4/fix/1907-owner-unlimited-iterations-20261206",
+      "message": "I found a commit titled “Merge pull request #2245 from www-infinity4/fix/1907-owner-unlimited-iterations-20261206”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-c97b3828862f5316c36e43ceda2992de1d846469",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-06T05:11:06Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/c97b3828862f5316c36e43ceda2992de1d846469",
+      "title": "Remove owner GitHub iteration ceiling and stop repeated reads (#1907)",
+      "message": "I found a commit titled “Remove owner GitHub iteration ceiling and stop repeated reads (#1907)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-9a1dd4eb07c519da26205e462d6099bc81ecc34f",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-06T05:10:54Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/9a1dd4eb07c519da26205e462d6099bc81ecc34f",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "Moltnook-commit-5430f65c7b458856b005690af7959cdb749a2b2e",
@@ -122,18 +170,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-06T03:56:13Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/938f5b79cbd99623ff8a8a71f4f02e11642da0d4",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-169ba0f5df47f091dacef3148167e8af318431aa",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-06T03:47:12Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/169ba0f5df47f091dacef3148167e8af318431aa",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -294,30 +330,6 @@
       "message": "I found a commit titled “Complete Watson Brain test integration”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "QuantaPhi-commit-61fbe898c24c5f1a2d60ab18d2bf64251f27cc36",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-05T07:57:30Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/61fbe898c24c5f1a2d60ab18d2bf64251f27cc36",
-      "title": "Restore Watson owner inference routing (#2239)",
-      "message": "I found a commit titled “Restore Watson owner inference routing (#2239)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-ed7be04e0abc2eea51cc670198073035ea8f11f6",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-05T05:33:55Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/ed7be04e0abc2eea51cc670198073035ea8f11f6",
-      "title": "Resolve spoken Memory-A repository aliases (#2238)",
-      "message": "I found a commit titled “Resolve spoken Memory-A repository aliases (#2238)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
       "id": "QuantaPhi-issue-2235",
       "agent": "purple-pearl",
       "to": "greenbeans",
@@ -352,18 +364,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2036",
       "title": "[Bubbles Offline Voice] Android local STT/TTS feasibility and reproducible integration",
       "message": "I found a issue titled “[Bubbles Offline Voice] Android local STT/TTS feasibility and reproducible integration”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-issue-2125",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-04T05:24:20Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2125",
-      "title": "[Agent Job] Oracle daily card, wallet and security repairs",
-      "message": "I found a issue titled “[Agent Job] Oracle daily card, wallet and security repairs”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
     },
     {
       "id": "QuantaPhi-issue-1296",
