@@ -13,7 +13,7 @@ const production=[clock,{name:'WORK_DB',type:'d1',database_id:'4aa6a463-02c6-48c
 const active={deployments:[{id:PRODUCTION_DEPLOYMENT,versions:[
  {version_id:PRODUCTION_VERSION,percentage:100}]}]};
 const productionVersion={resources:{bindings:production}};
-const stagedVersion={id:CANDIDATE_VERSION,resources:{bindings:[...production],script_runtime:{compatibility_date:'2026-10-10',compatibility_flags:['global_fetch_strictly_public']}},annotations:{
+const stagedVersion={id:CANDIDATE_VERSION,resources:{bindings:[...production,{name:'WATSON_OWNER_AI_TOKEN',type:'secret_text'},{name:'WATSON_WRITER_PROVIDER',type:'plain_text',text:'watson'}],script_runtime:{compatibility_date:'2026-10-10',compatibility_flags:['global_fetch_strictly_public']}},annotations:{
  'workers/message':'Verified Brain source from QuantaPhi commit '+SOURCE_SHA
 }};
 const previews=[{id:PREVIEW_ID,slug:PREVIEW_SLUG}];
@@ -82,3 +82,16 @@ test('candidate routing flag and isolated readback must be exact; unrelated flag
   assert.throws(()=>assertUpdatedPreview({before:original,after,productionBefore:active,productionAfter:active}),/runtime_flags_unverified/);
  }
 });
+
+ test('only the exact two phone-staged Watson bindings are accepted, never imported into isolated Preview',()=>{
+  assert.doesNotThrow(()=>checkPreviewPatchPreflight(args));
+  const baseline=stagedVersion.resources.bindings;
+  const reject=list=>assert.throws(()=>checkPreviewPatchPreflight({...args,stagedVersion:{...stagedVersion,resources:{...stagedVersion.resources,bindings:list}}}),/binding_parity/);
+  reject(baseline.slice(0,-1));
+  reject(baseline.map(b=>b.name==='WATSON_WRITER_PROVIDER'?{...b,text:'original'}:b));
+  reject(baseline.map(b=>b.name==='WATSON_OWNER_AI_TOKEN'?{...b,type:'plain_text'}:b));
+  reject([...baseline,{name:'UNAPPROVED',type:'secret_text'}]);
+  reject(baseline.map(b=>b.name==='CLOCK'?{...b,namespace_id:'c'.repeat(32)}:b));
+  reject(baseline.map(b=>b.name==='WORK_DB'?{...b,name:'CLOCK'}:b));
+  assert.throws(()=>checkPreviewPatchPreflight({...args,deployments:{items:[{...original.items[0],env:{...env,WATSON_OWNER_AI_TOKEN:{type:'secret_text'}}}]}}),/isolated_preview_binding/);
+ });
