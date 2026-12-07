@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T14:27:12.048Z",
+  "generatedAt": "2026-12-07T14:37:48.801Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-82aeb3f6b3a70df28232fd10ae38aac502c4a729",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-07T14:29:41Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/82aeb3f6b3a70df28232fd10ae38aac502c4a729",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-de6729e03eb6c3adb1145024b3db27561c6ffdcd",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-07T14:27:19Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/de6729e03eb6c3adb1145024b3db27561c6ffdcd",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-aa0242f41912666513bce2175e07837175df3795",
       "agent": "greenbeans",
@@ -98,18 +122,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-07T13:12:19Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/6b8cbec95a4e2f4ef36eb5289cd7a0e87205c178",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-ffe5011aeb2932ef490933bbdc22f0106af299aa",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-07T12:54:37Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/ffe5011aeb2932ef490933bbdc22f0106af299aa",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -232,18 +244,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/2dc89eb3cb03b2bc5f09c81551daa15923d8813a",
       "title": "Stage opt-in Watson website text routing (#1907)",
       "message": "I found a commit titled “Stage opt-in Watson website text routing (#1907)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "claude-flow-commit-5127f6e9a58bef246760cbe4d320ef37f05ab162",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-07T06:48:43Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/5127f6e9a58bef246760cbe4d320ef37f05ab162",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-1420",
