@@ -12,10 +12,10 @@ const SHA=/^[0-9a-f]{40}$/;
 const SCRIPT='infinity-brain-clock';
 const ACCOUNT='ef25728c096c6ba92cf510caa2058003';
 const RECEIPT='repository-receipts/brain-owner-release.json';
-export const STABLE_VERSION='4cb6d94d-df8a-4dcf-9923-9fd99cea32a5';
-export const CANDIDATE_VERSION='6936c7ed-9f78-48b6-b19f-1a430a1f365a';
-export const SOURCE_COMMIT='acfd3c9aac055a9fd8c960851885e1da324e37f0';
-export const BASELINE_DEPLOYMENT='edca44f0-a72d-41ee-a1a0-b4bee2ca0e3f';
+export const STABLE_VERSION='ef2aefce-3068-486c-a300-a61b7133f150';
+export const CANDIDATE_VERSION='63c87dd9-626d-45b4-a620-45afd836bde0';
+export const SOURCE_COMMIT='dbf89c67c65b1c24af337dfe2548c0fac7dc90d7';
+export const BASELINE_DEPLOYMENT='fc5d8253-d604-4226-bd5f-28bc3f083774';
 const REQUIRED=['BOT_WALLET','BOT_WORK_SECRET','CLOCK','MODELS','WORK_DB','WRITER_AI','WRITER_OWNER_HASH'];
 function stable(v){if(Array.isArray(v))return v.map(stable);if(v&&typeof v==='object')return Object.fromEntries(Object.keys(v).sort().map(k=>[k,stable(v[k])]));return v;}
 function digest(x){return createHash('sha256').update(JSON.stringify(stable(x))).digest('hex');}
@@ -26,7 +26,7 @@ export function validateCanary(receipt,{now=Date.now()}={}){
   receipt.prodBeforeAfterEqual!==true||receipt.isolatedD1!==true||
   receipt.isolatedDurableObject!==true||receipt.originalTicketsCopied!==false||
   receipt.ownerOrWalletWrites!==false||receipt.liveProductionPromoted!==false||
-  receipt.isolationVerified!==true||receipt.runnerProgressVerified!==true||!(Number(receipt.checked)>=13)||
+  receipt.isolationVerified!==true||receipt.runnerProgressVerified!==true||receipt.githubReadTransportVerified!==true||!(Number(receipt.checked)>=14)||
   receipt.consentTransport?.reachable!==true||receipt.consentTransport?.httpStatus!==401||
   receipt.consentTransport?.error!=='bridge_runner_not_verified'||
   JSON.stringify(receipt.compatibilityFlags)!==JSON.stringify(['global_fetch_strictly_public']))
@@ -50,7 +50,12 @@ export function requireBindingAndRuntimeParity(stableVersion,candidateVersion){
  const right=Object.fromEntries(newList.map(b=>[b.name,b]));
  if(Object.keys(left).length!==old.length||Object.keys(right).length!==newList.length)
   throw Error('duplicate_worker_binding_detected');
- if(JSON.stringify(Object.keys(left).sort())!==JSON.stringify(Object.keys(right).sort()))
+ if(Object.keys(right).length!==Object.keys(left).length+2||
+  left.WATSON_OWNER_AI_TOKEN||left.WATSON_WRITER_PROVIDER||
+  !right.WATSON_OWNER_AI_TOKEN||!right.WATSON_WRITER_PROVIDER||
+  digest(right.WATSON_OWNER_AI_TOKEN)!==digest({name:'WATSON_OWNER_AI_TOKEN',type:'secret_text'})||
+  digest(right.WATSON_WRITER_PROVIDER)!==digest({name:'WATSON_WRITER_PROVIDER',type:'plain_text',text:'watson'})||
+  Object.keys(left).some(name=>!Object.hasOwn(right,name)))
   throw Error('worker_binding_name_mismatch');
  for(const name of REQUIRED){
   if(!left[name]||!right[name]||digest(left[name])!==digest(right[name]))
@@ -65,7 +70,7 @@ export function requireBindingAndRuntimeParity(stableVersion,candidateVersion){
  const canonical=x=>JSON.stringify((x?.resources?.script?.named_handlers||[]).map(h=>[h.name,[...h.handlers].sort()]).sort());
  if(canonical(stableVersion)!==canonical(candidateVersion))
   throw Error('worker_class_or_entrypoint_drift');
- if(JSON.stringify([...(b?.compatibility_flags||[])].sort())!==JSON.stringify(['global_fetch_strictly_public']))
+ if(JSON.stringify([...(b?.compatibility_flags||[])].sort())!==JSON.stringify(['global_fetch_strictly_public'])||digest(a)!==digest(b))
   throw Error('candidate_runtime_flag_drift');
  return {count:old.length,runtime:a.compatibility_date,migrationTag:a.migration_tag,
   compatibilityFlags:[...b.compatibility_flags]};
@@ -113,9 +118,11 @@ async function perform(mode,approval,request=fetch){
   call('/deployments'),call('/versions/'+STABLE_VERSION),
   call('/versions/'+CANDIDATE_VERSION),call('/subdomain')
  ]);
+ if(candidateV?.id!==CANDIDATE_VERSION||stableV?.id!==STABLE_VERSION||
+  !String(candidateV.annotations?.['workers/message']||'').includes(SOURCE_COMMIT))throw Error('pinned_worker_source_unverified');
  const canary=mode==='release'?JSON.parse(readFileSync('canary-proof/brain-isolated-preview-receipt.json','utf8')):null;
  const plan=releaseDecision({mode,approval,actor,canary,stableVersion:stableV,candidateVersion:candidateV,
-  deployments:dep,previewEnabled:subdomain?.previews_enabled});
+  deployments:dep,previewEnabled:subdomain?.previews_enabled!==false});
  mkdirSync('repository-receipts',{recursive:true});
  let mutationStarted=false;
  const writeReceipt=(receipt)=>writeFileSync(RECEIPT,JSON.stringify(receipt,null,2)+'\n');
