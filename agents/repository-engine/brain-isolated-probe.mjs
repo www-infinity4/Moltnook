@@ -37,7 +37,7 @@ export default {
   // one immutable PUBLIC source commit. No owner token or write is involved.
   let githubReadTransportVerified=false;
   try{
-   const sha='d8a8893cb50d4db8ed37d24d926204adcca4f40d';
+   const sha='dbf89c67c65b1c24af337dfe2548c0fac7dc90d7';
    const result=await githubReadNoRedirect('https://api.github.com/repos/www-infinity4/QuantaPhi/commits/'+sha,{
     headers:{Accept:'application/vnd.github+json','User-Agent':'Infinity-Isolated-Brain-Canary'},
     signal:AbortSignal.timeout(10000)});
