@@ -1,6 +1,12 @@
 name: Owner-approved Robot Brain production release or rollback
 
 on:
+  pull_request:
+    paths:
+      - 'agents/repository-engine/brain-owner-release.mjs'
+      - 'agents/repository-engine/brain-owner-release.test.mjs'
+      - '.github/workflows/moltnook-brain-owner-release.yml'
+      - '.github/workflows/brain-guarded-release-dispatch.yml'
   workflow_dispatch:
     inputs:
       operation:
@@ -25,8 +31,36 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  regression:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          node --check agents/repository-engine/brain-owner-release.mjs
+          node --test agents/repository-engine/brain-owner-release.test.mjs agents/repository-engine/rollout-gate.test.mjs agents/repository-engine/evaluate-rollout.test.mjs
+      - uses: actions/download-artifact@v4
+        with:
+          name: brain-isolated-preview-receipt
+          run-id: 47746287424
+          repository: www-infinity4/Moltnook
+          github-token: ${{ github.token }}
+          path: canary-proof
+      - name: Validate exact immutable canary receipt without deployment credentials
+        run: |
+          node --input-type=module <<'NODE'
+          import {readFileSync} from 'node:fs';
+          import {validateCanary} from './agents/repository-engine/brain-owner-release.mjs';
+          const receipt=validateCanary(JSON.parse(readFileSync('canary-proof/brain-isolated-preview-receipt.json','utf8')));
+          console.log('Pinned isolated canary proof verified: '+receipt.checked+' checks');
+          NODE
   verify-and-release:
-    if: ${{ github.actor == 'www-infinity4' && github.ref == 'refs/heads/main' }}
+    if: ${{ github.event_name == 'workflow_dispatch' && github.actor == 'www-infinity4' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     timeout-minutes: 14
     environment: robot-brain-production
@@ -61,7 +95,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           name: brain-isolated-preview-receipt
-          run-id: 45012989916
+          run-id: 47746287424
           repository: www-infinity4/Moltnook
           github-token: ${{ github.token }}
           path: canary-proof
@@ -79,8 +113,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          git -C quantaphi-source fetch --no-tags origin d8a8893cb50d4db8ed37d24d926204adcca4f40d
-          git -C quantaphi-source diff --exit-code d8a8893cb50d4db8ed37d24d926204adcca4f40d HEAD -- \
+          git -C quantaphi-source fetch --no-tags origin dbf89c67c65b1c24af337dfe2548c0fac7dc90d7
+          git -C quantaphi-source diff --exit-code dbf89c67c65b1c24af337dfe2548c0fac7dc90d7 HEAD -- \
             workers/infinity-brain-clock workers/bubbles-tools
           test -f canary-proof/brain-isolated-preview-receipt.json
           node --input-type=module <<'NODE'

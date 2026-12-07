@@ -6,10 +6,10 @@
 import {readFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 
-export const PRODUCTION_DEPLOYMENT='72a4d7d7-148e-49fd-b8c6-a6b3141f004a';
-export const PRODUCTION_VERSION='6936c7ed-9f78-48b6-b19f-1a430a1f365a';
-export const CANDIDATE_VERSION='c8998a57-b7ba-4b3b-89e1-f17fbe4ba3bf';
-export const SOURCE_SHA='d8a8893cb50d4db8ed37d24d926204adcca4f40d';
+export const PRODUCTION_DEPLOYMENT='fc5d8253-d604-4226-bd5f-28bc3f083774';
+export const PRODUCTION_VERSION='ef2aefce-3068-486c-a300-a61b7133f150';
+export const CANDIDATE_VERSION='63c87dd9-626d-45b4-a620-45afd836bde0';
+export const SOURCE_SHA='dbf89c67c65b1c24af337dfe2548c0fac7dc90d7';
 export const PREVIEW_SLUG='brain-candidate-26518e96';
 export const PREVIEW_ID='b5ad542188964721a0ab59319c1f0b3a';
 const ACCOUNT='ef25728c096c6ba92cf510caa2058003';
@@ -32,7 +32,12 @@ export function checkPreviewPatchPreflight({production,productionVersion,stagedV
  const prodBindings=productionVersion?.resources?.bindings||[];
  const candidateBindings=stagedVersion?.resources?.bindings||[];
  if(!Array.isArray(prodBindings)||!Array.isArray(candidateBindings)||
-    prodBindings.length!==candidateBindings.length||
+    prodBindings.length+2!==candidateBindings.length||
+    new Set(prodBindings.map(b=>b.name)).size!==prodBindings.length||
+    new Set(candidateBindings.map(b=>b.name)).size!==candidateBindings.length||
+    prodBindings.some(b=>['WATSON_OWNER_AI_TOKEN','WATSON_WRITER_PROVIDER'].includes(b.name))||
+    !candidateBindings.some(b=>b.name==='WATSON_OWNER_AI_TOKEN'&&b.type==='secret_text'&&Object.keys(b).length===2)||
+    !candidateBindings.some(b=>b.name==='WATSON_WRITER_PROVIDER'&&b.type==='plain_text'&&b.text==='watson'&&Object.keys(b).length===3)||
     prodBindings.some(a=>JSON.stringify(a)!==
       JSON.stringify(candidateBindings.find(b=>b.name===a.name))))
   throw Error('staged_worker_binding_parity_failed');
@@ -54,7 +59,7 @@ export function checkPreviewPatchPreflight({production,productionVersion,stagedV
  const list=deployments?.items||deployments;
  const latest=Array.isArray(list)?list[0]:null,env=latest?.env||{};
  if(!latest||latest.main_module!==candidateName||
-   !['bbf3a91','19510f5','ca40684','92c0e39','0206dba','715b0ef','c59d465','609ae96','acfd3c9',SOURCE_SHA.slice(0,7)].includes(latest.annotations?.['workers/tag'])||
+   !['bbf3a91','19510f5','ca40684','92c0e39','0206dba','715b0ef','c59d465','609ae96','acfd3c9','d8a8893',SOURCE_SHA.slice(0,7)].includes(latest.annotations?.['workers/tag'])||
    JSON.stringify(Object.keys(env).sort())!==
      JSON.stringify(['BRAIN_CANARY_MODE','CLOCK','WORK_DB'])||
    env.BRAIN_CANARY_MODE?.text!=='isolated'||

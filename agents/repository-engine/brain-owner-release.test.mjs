@@ -24,7 +24,9 @@ const bindings=[
  ['WORK_DB','d1',{database_id:'existing-d1'}],
  ['WRITER_AI','ai',{}],['WRITER_OWNER_HASH','plain_text',{text:'secret-owner-id-for-test'}]
 ].map(([name,type,properties])=>({name,type,...properties}));
-const version=(list=bindings,flags=[])=>({resources:{
+const watson=[{name:'WATSON_OWNER_AI_TOKEN',type:'secret_text'},{name:'WATSON_WRITER_PROVIDER',type:'plain_text',text:'watson'}];
+const candidateBindings=[...bindings,...watson];
+const version=(list=bindings,flags=['global_fetch_strictly_public'])=>({resources:{
  bindings:list,script_runtime:{migration_tag:'v1',compatibility_date:'2026-10-10',compatibility_flags:flags},
  script:{named_handlers:[{name:'BrainClock',handlers:['class']}]}
 }});
@@ -33,7 +35,7 @@ const deployed=(versionId=STABLE_VERSION,id=BASELINE_DEPLOYMENT)=>({
 });
 const input={
  mode:'release',approval:'DEPLOY_BRAIN_100',actor:'www-infinity4',
- canary,stableVersion:version(),candidateVersion:version([...bindings].reverse(),['global_fetch_strictly_public']),
+ canary,stableVersion:version(),candidateVersion:version([...candidateBindings].reverse()),
  deployments:deployed(),previewEnabled:false,now
 };
 test('a real fresh synthetic isolated canary plus exact bindings can propose one whole-version release',()=>{
@@ -68,18 +70,18 @@ test('owner consent does not skip isolated preview receipts and canary age',()=>
 });
 test('no service, owner, model, wallet or DO binding may change on promotion',()=>{
  for(const name of ['BOT_WALLET','BOT_WORK_SECRET','CLOCK','MODELS','WORK_DB','WRITER_AI','WRITER_OWNER_HASH']){
-  const changed=bindings.map(b=>b.name===name?{...b,changed:'not-approved'}:b);
+  const changed=candidateBindings.map(b=>b.name===name?{...b,changed:'not-approved'}:b);
   assert.throws(()=>requireBindingAndRuntimeParity(version(),version(changed)),
    new RegExp('worker_binding_drift_'+name));
  }
- const extra=[...bindings,{name:'NEW_GLOBAL_SECRET',type:'secret_text'}];
+ const extra=[...candidateBindings,{name:'NEW_GLOBAL_SECRET',type:'secret_text'}];
  assert.throws(()=>requireBindingAndRuntimeParity(version(),version(extra)),/worker_binding_name_mismatch/);
 });
 test('no migration, new named handler or runtime compat date may sneak into singleton production',()=>{
- const runtime=version();
+ const runtime=version(candidateBindings);
  runtime.resources.script_runtime.migration_tag='v2';
  assert.throws(()=>requireBindingAndRuntimeParity(version(),runtime),/migration_or_compatibility_drift/);
- const changed=version();
+ const changed=version(candidateBindings);
  changed.resources.script.named_handlers.push({name:'OwnerEscalation',handlers:['class']});
  assert.throws(()=>requireBindingAndRuntimeParity(version(),changed),/class_or_entrypoint_drift/);
 });
@@ -110,12 +112,20 @@ test('post-deployment acknowledgement must include exact expected deployment/ver
 });
 
 test('public routing and transport evidence are mandatory and cannot admit unrelated runtime flags',()=>{
- assert.throws(()=>requireBindingAndRuntimeParity(version(),version()),/runtime_flag_drift/);
- assert.throws(()=>requireBindingAndRuntimeParity(version(),version(bindings,['global_fetch_strictly_public','nodejs_compat'])),/runtime_flag_drift/);
+ assert.throws(()=>requireBindingAndRuntimeParity(version(),version(candidateBindings,[])),/runtime_flag_drift/);
+ assert.throws(()=>requireBindingAndRuntimeParity(version(),version(candidateBindings,['global_fetch_strictly_public','nodejs_compat'])),/runtime_flag_drift/);
  for(const patch of [
   {consentTransport:{reachable:false,httpStatus:0,error:'transport_failed'}},
   {consentTransport:{reachable:true,httpStatus:200,error:'bridge_runner_not_verified'}},
   {compatibilityFlags:[]},
   {compatibilityFlags:['global_fetch_strictly_public','nodejs_compat']}
  ]) assert.throws(()=>validateCanary({...canary,...patch},{now}),/isolated_canary/);
+});
+
+test('only the phone-staged Watson token and exact provider may be added; all old bindings stay intact',()=>{
+ assert.doesNotThrow(()=>requireBindingAndRuntimeParity(version(),version(candidateBindings)));
+ for(const invalid of [bindings,[...bindings,watson[0]], [...bindings,watson[1]], [...bindings,{...watson[0],type:'plain_text'},watson[1]], [...bindings,watson[0],{...watson[1],text:'original'}], [...bindings,watson[0],{...watson[1],text:'watson',unexpected:true}]])
+  assert.throws(()=>requireBindingAndRuntimeParity(version(),version(invalid)),/worker_binding_name_mismatch/);
+ const runtime=version(candidateBindings);runtime.resources.script_runtime.usage_model='unexpected';
+ assert.throws(()=>requireBindingAndRuntimeParity(version(),runtime),/runtime_flag_drift/);
 });

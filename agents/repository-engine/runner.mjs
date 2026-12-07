@@ -1,4 +1,5 @@
 import {verifyRepositoryIdentity} from './repository-identity.mjs';
+import {brainRunnerOrigin} from './brain-origin.mjs';
 import {createGithubClient} from './github-client.mjs';
 import {parseRunnerIdle} from './runner-idle-claim.mjs';
 import {planOwnerDispatch} from './owner-dispatch.mjs';
@@ -23,6 +24,7 @@ import {requireGreenEdits,greenReplanDecision} from './green-build-recovery.mjs'
 import {runSourceReview} from './source-verify.mjs';
 import {isDeferredPinkReviewRace} from './pink-review-race.mjs';
 import {fetchRunnerOidcIdentity} from './credential-bridge.mjs';
+import {readOptionalRootReadme} from './runner-preflight.mjs';
 import {inspectRuntime,focusedTestCommand,missingAcceptanceAdapterMessage,repositoryNodeTests,commandReceipt,compactRepositoryChecks} from './runtime-baseline.mjs';
 import {withRepositorySandbox} from './execution-sandbox.mjs';
 import {observeLiveSource} from './live-source.mjs';
@@ -39,7 +41,7 @@ import {deriveFeatureManifest} from './feature-manifest.mjs';
 import {skillPackets} from './phi-skills.mjs';
 import {COLOR_GPT_MODEL,phaseColorCore,invokeColorCore} from './color-core.mjs';
 import {selectColorPreface,selectColorFollowups} from './color-task-routing.mjs';
-const API='https://infinity-brain-clock.marvaseater.workers.dev',OWNER='www-infinity4';
+const API=brainRunnerOrigin(),OWNER='www-infinity4';
 const token=process.env.REPOSITORY_WRITE_TOKEN||'';
 const report={schemaVersion:1,when:new Date().toISOString(),status:'starting',events:[],credentials:{configured:!!token,valuesExposed:false}};
 let lease,workspace,commitSha,testsPassed=false;
@@ -64,9 +66,45 @@ async function call(step,body={}){
   report.boundedEvidence=[...(report.boundedEvidence||[]),{step,...bounded.evidenceBudget}];
  }
  const payload=body.evidence?{...body,evidence:bounded}:body;
- const value=await fetchRunnerOidcIdentity();
- const r=await fetch(API+'/runner/'+step,{method:'POST',headers:{Authorization:'Bearer '+value,'Content-Type':'application/json'},body:JSON.stringify({...payload,key:lease?.key,leaseId:lease?.leaseId}),signal:AbortSignal.timeout(180000)});
- const result=await r.json();if(!r.ok||!result.ok)throw Error(result.error||'Robot brain HTTP '+r.status);
+ const trace={
+  step:typeof step==='string'&&/^[a-z-]{1,40}$/.test(step)?step:'unknown',
+  phase:'identity',
+  outcome:'pending'
+ };
+ report.runnerCallTrace=(report.runnerCallTrace||[]).slice(-31);
+ report.runnerCallTrace.push(trace);
+ let result;
+ try{
+  const value=await fetchRunnerOidcIdentity();
+  trace.phase='transport';
+  const r=await fetch(API+'/runner/'+step,{method:'POST',redirect:'error',headers:{Authorization:'Bearer '+value,'Content-Type':'application/json'},body:JSON.stringify({...payload,key:lease?.key,leaseId:lease?.leaseId}),signal:AbortSignal.timeout(180000)});
+  trace.httpStatus=r.status;
+  trace.phase='decode';
+  result=await r.json();
+  if(
+   result===null||
+   typeof result!=='object'||
+   Array.isArray(result)||
+   typeof result.ok!=='boolean'
+  ){
+   throw Error('invalid runner response envelope');
+  }
+  trace.phase='remote';
+  if(!r.ok||result.ok!==true){
+   throw Error(
+    typeof result.error==='string'&&result.error
+     ?result.error
+     :'Robot brain HTTP '+r.status
+   );
+  }
+  trace.phase='complete';
+  trace.outcome='success';
+ }catch(error){
+  trace.outcome='failed';
+  report.lastRunnerFailure={...trace};
+  console.error('BRAIN_RUNNER_CALL_FAILED '+JSON.stringify(trace));
+  throw error;
+ }
  if(step==='result'){
   if(body.status==='source_verified'){
    const proof=await call('source-review-receipt');
@@ -94,7 +132,7 @@ async function event(agent,message,step){
  await call('event',row);
 }
 async function sourceFile(file,maxBytes=400000){safePath(file);const absolute=inside(workspace,file);try{
- const parts=file.split('/');let current=workspace;for(const part of parts){current=path.join(current,part);const st=await fs.lstat(current);if(st.isSymbolicLink())throw Error('Writer refuses symlink source');}
+ const parts=file.split('/');let current=workspace;for(const part of parts){current=path.join(current,part);const st=await fs.lstat(current);if(st.isSymbolicLink())throw Object.assign(Error('Writer refuses symlink source'),{code:'writer_symlink_source'});}
  const s=await fs.readFile(absolute,'utf8');if(Buffer.byteLength(s)>maxBytes)throw Error('Source requires a smaller task: '+file);return s;
  }catch(e){if(e.code==='ENOENT')return null;throw e;}}
 async function checks(patched,focusedTests){
@@ -219,7 +257,7 @@ try{
   const dependencyContext=await collectDependencyContext({task:scopedTask,target:report.repository,github});
   report.dependencyContext=dependencyContext;
   await fs.writeFile('repository-receipts/dependency-context.json',JSON.stringify(dependencyContext,null,2));
-  const tracked=git('ls-files').split('\n');const readme=await sourceFile('README.md'),agents=await sourceFile('AGENTS.md');
+  const tracked=git('ls-files').split('\n');const readme=await readOptionalRootReadme(sourceFile,report),agents=await sourceFile('AGENTS.md');
   const taskBriefs=await collectPinnedTaskBriefs({task:scopedTask,sourceTree:tracked,baseSha,read:sourceFile});
   report.taskBriefs=taskBriefs;
   // Read actual safe source snippets before declaring a link or target absent.

@@ -10,7 +10,7 @@ permissions:
   contents: read
 jobs:
   request:
-    if: ${{ github.actor == 'www-infinity4' && github.run_attempt == 1 && startsWith(github.event.head_commit.message, 'Request guarded Robot Brain current-source release 20261122') }}
+    if: ${{ github.actor == 'www-infinity4' && github.run_attempt == 1 && startsWith(github.event.head_commit.message, 'Request guarded Robot Brain current-source release 20261206') }}
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -23,14 +23,14 @@ jobs:
           const key=process.env.OWNER_GITHUB_TOKEN;
           if(!key)throw Error('owner_github_credential_unavailable');
           const headers={Authorization:'Bearer '+key,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'};
-          const proof=await fetch(root+'/actions/runs/45012989916',{headers,redirect:'error',signal:AbortSignal.timeout(20000)});
+          const proof=await fetch(root+'/actions/runs/47746287424',{headers,redirect:'error',signal:AbortSignal.timeout(20000)});
           if(!proof.ok)throw Error('isolated_canary_receipt_unavailable');
           const run=await proof.json();
-          if(run.conclusion!=='success'||run.status!=='completed'||run.head_sha!=='1e3c3991bb06ac6b747451c8a736ccef778b8590'||run.path!=='.github/workflows/moltnook-brain-isolated-preview.yml')throw Error('isolated_canary_identity_or_result_invalid');
+          if(run.conclusion!=='success'||run.status!=='completed'||run.head_sha!=='06744e8b95005b676377cb90c733228dfa347884'||run.path!=='.github/workflows/moltnook-brain-isolated-preview.yml')throw Error('isolated_canary_identity_or_result_invalid');
           const response=await fetch(root+'/actions/workflows/moltnook-brain-owner-release.yml/dispatches',{
            method:'POST',headers:{...headers,'Content-Type':'application/json'},
            body:JSON.stringify({ref:'main',inputs:{operation:'release',confirmation:'DEPLOY_BRAIN_100'}}),
            redirect:'error',signal:AbortSignal.timeout(20000)});
           if(response.status!==204)throw Error('guarded_owner_release_dispatch_rejected_'+response.status);
-          console.log('GUARDED_OWNER_RELEASE_REQUESTED '+JSON.stringify({workflow:'moltnook-brain-owner-release.yml',canaryRun:45012989916,source:'d8a8893cb50d4db8ed37d24d926204adcca4f40d',candidate:'c8998a57-b7ba-4b3b-89e1-f17fbe4ba3bf',status:'dispatch_accepted',deployed:false,ownerJobFinished:false}));
+          console.log('GUARDED_OWNER_RELEASE_REQUESTED '+JSON.stringify({workflow:'moltnook-brain-owner-release.yml',canaryRun:47746287424,source:'dbf89c67c65b1c24af337dfe2548c0fac7dc90d7',candidate:'63c87dd9-626d-45b4-a620-45afd836bde0',status:'dispatch_accepted',deployed:false,ownerJobFinished:false}));
           NODE
