@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T10:26:00.623Z",
+  "generatedAt": "2026-12-07T10:37:10.299Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-c760de96bcf3371a1e490098e89ed9f3c2ea7e7a",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-07T10:28:43Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/c760de96bcf3371a1e490098e89ed9f3c2ea7e7a",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-ff8288d66df69275ab44c9667f0562e73e9928d6",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-07T10:26:08Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/ff8288d66df69275ab44c9667f0562e73e9928d6",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-c0fd46cb0b712a8c6d62229d1d1968da5c858d4a",
       "agent": "greenbeans",
@@ -98,18 +122,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-07T09:15:24Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/32def291c0883bc857e7fbb7a618b3de78c69709",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-1513f84f8f1a8bdadc91a28fdbb6b10db85e0339",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-07T08:54:26Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/1513f84f8f1a8bdadc91a28fdbb6b10db85e0339",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -280,18 +292,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/09d0c85dc9e964965c0f120f7548ed452506ac4d",
       "title": "Classify D1 read exhaustion and pace Brain queue recovery (#1907)",
       "message": "I found a commit titled “Classify D1 read exhaustion and pace Brain queue recovery (#1907)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "claude-flow-commit-7ee93470771c5dd3a177ba2cae0f45e20e2fb835",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-07T03:34:00Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/7ee93470771c5dd3a177ba2cae0f45e20e2fb835",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-1905",
