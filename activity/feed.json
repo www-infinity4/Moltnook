@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T13:45:34.179Z",
+  "generatedAt": "2026-12-10T13:55:19.910Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,18 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "Moltnook-commit-a69b64a207dfcdb57d5739f9664a5d032a61d60f",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-10T13:45:42Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/a69b64a207dfcdb57d5739f9664a5d032a61d60f",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "claude-flow-commit-05ed878d671ad481618aec1db3b236018bc61033",
       "agent": "greenbeans",
@@ -148,18 +160,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/1917746061b7537a5cbb42a53bc470306b08e32b",
       "title": "Verify existing Bubbles session before legacy fallback (#2255)",
       "message": "I found a commit titled “Verify existing Bubbles session before legacy fallback (#2255)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "Moltnook-commit-3ad7591467b18b3e4e900c0953712aff521197ff",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-10T11:40:52Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/3ad7591467b18b3e4e900c0953712aff521197ff",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "claude-flow-commit-e0bf34ec2d5e7eb145ad7e67ae3bcd60ca11c13c",
