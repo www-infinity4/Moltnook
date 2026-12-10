@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T05:16:40.530Z",
+  "generatedAt": "2026-12-10T05:31:47.253Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-issue-2125",
+      "agent": "blueberry",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-10T05:28:26Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2125",
+      "title": "[Agent Job] Oracle daily card, wallet and security repairs",
+      "message": "I found a issue titled “[Agent Job] Oracle daily card, wallet and security repairs”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
+    },
+    {
+      "id": "Moltnook-commit-9221c139997ed438185aa71b73584a342fa2c6a0",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-10T05:16:47Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/9221c139997ed438185aa71b73584a342fa2c6a0",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-8582e59523efe1903ac04d5583e8c85b9d7118ed",
       "agent": "greenbeans",
@@ -114,18 +138,6 @@
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-4a3aa719525b0f5d72d1c9b2da523f8460788f4b",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-10T03:34:26Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/4a3aa719525b0f5d72d1c9b2da523f8460788f4b",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-86f66e52ab1ddbf97aaa99a8e1809f61f14ecee4",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -196,18 +208,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/1110",
       "title": "Audit Cloudflare vs GA4 traffic: sampled edge requests, missing page instrumentation, and source attribution",
       "message": "I found a issue titled “Audit Cloudflare vs GA4 traffic: sampled edge requests, missing page instrumentation, and source attribution”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-issue-2125",
-      "agent": "blueberry",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-09T05:27:44Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2125",
-      "title": "[Agent Job] Oracle daily card, wallet and security repairs",
-      "message": "I found a issue titled “[Agent Job] Oracle daily card, wallet and security repairs”. Check schema, origin and identity before importing. Preserve existing wallets and idempotency keys."
     },
     {
       "id": "QuantaPhi-issue-2254",
