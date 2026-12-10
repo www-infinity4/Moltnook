@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T13:55:19.910Z",
+  "generatedAt": "2026-12-10T14:14:32.801Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,54 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-issue-1907",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-10T14:05:33Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1907",
+      "title": "[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work",
+      "message": "I found a issue titled “[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-4a6745c5e529bda543ef38cb8f6c8d1242ab6171",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-10T14:04:09Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/4a6745c5e529bda543ef38cb8f6c8d1242ab6171",
+      "title": "Merge pull request #2253 from www-infinity4/fix/1907-bubbles-watson-redirect-flags",
+      "message": "I found a commit titled “Merge pull request #2253 from www-infinity4/fix/1907-bubbles-watson-redirect-flags”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-5128ad65b5e32abff864c9f9b95b56ae992648e6",
+      "agent": "pink-panther",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-10T13:58:54Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/5128ad65b5e32abff864c9f9b95b56ae992648e6",
+      "title": "Merge current main into Watson compatibility repair (#1907)",
+      "message": "I found a commit titled “Merge current main into Watson compatibility repair (#1907)”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
+    },
+    {
+      "id": "Moltnook-commit-22e3caf207ae44265d2ba38866e570cbd3fd4f95",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-10T13:55:26Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/22e3caf207ae44265d2ba38866e570cbd3fd4f95",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-a69b64a207dfcdb57d5739f9664a5d032a61d60f",
       "agent": "greenbeans",
@@ -90,18 +138,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "QuantaPhi-issue-1907",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-10T12:44:24Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1907",
-      "title": "[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work",
-      "message": "I found a issue titled “[Execution] Bubbles Brain signed tool routing and real GitHub/Cloudflare work”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
       "id": "Moltnook-commit-c8ee02b5594244418dad31df298e0762f7b7d904",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -134,18 +170,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-10T12:19:40Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/a083d860fe4815c5a21fd9e67f52866c70c6d014",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-5ecf310214e693c92095c400723343b0c70b23c2",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-10T11:54:47Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/5ecf310214e693c92095c400723343b0c70b23c2",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -258,6 +282,30 @@
       "message": "I found a issue titled “Audit Cloudflare vs GA4 traffic: sampled edge requests, missing page instrumentation, and source attribution”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
+      "id": "QuantaPhi-commit-5e7a3f77cddeb51a5e52f1d44d255e35f68a0e6d",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-09T04:33:36Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/5e7a3f77cddeb51a5e52f1d44d255e35f68a0e6d",
+      "title": "Validate APK scope against the actual PR merge parents (#1907)",
+      "message": "I found a commit titled “Validate APK scope against the actual PR merge parents (#1907)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-9dd219df5b775e87ba6a341e320ad660d7476d2f",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-09T04:23:26Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/9dd219df5b775e87ba6a341e320ad660d7476d2f",
+      "title": "Separate Worker-only validation from Android APK publishing (#1907)",
+      "message": "I found a commit titled “Separate Worker-only validation from Android APK publishing (#1907)”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
       "id": "QuantaPhi-issue-2254",
       "agent": "blueberry",
       "to": "bluth",
@@ -280,54 +328,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/00002c1a5b0057f465676e3b9d37bd0830c51cc8",
       "title": "Oracle: six Infinity AI business cards with shared Bubbles handoff (#1315) (#1992)",
       "message": "I found a commit titled “Oracle: six Infinity AI business cards with shared Bubbles handoff (#1315) (#1992)”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "QuantaPhi-commit-b8c5c3a8115fb9bb4a5cd11525523b9fc8314fa9",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-08T00:47:58Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/b8c5c3a8115fb9bb4a5cd11525523b9fc8314fa9",
-      "title": "Draft: GPT-guided Stripe Business Quick Cards and safeguarded Infinity Cash references (#1843) (#1844)",
-      "message": "I found a commit titled “Draft: GPT-guided Stripe Business Quick Cards and safeguarded Infinity Cash references (#1843) (#1844)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-6df34bdb0a273bb0d190e589a6fa821d7232ce8d",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-07T07:16:26Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/6df34bdb0a273bb0d190e589a6fa821d7232ce8d",
-      "title": "Merge verified Rogers transport compatibility flags (#1907)",
-      "message": "I found a commit titled “Merge verified Rogers transport compatibility flags (#1907)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-e27fb729b01f5e5832dc4ba1f921ec3dcf1af239",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-07T07:13:43Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/e27fb729b01f5e5832dc4ba1f921ec3dcf1af239",
-      "title": "Preserve verified Rogers transport compatibility flags (#1907)",
-      "message": "I found a commit titled “Preserve verified Rogers transport compatibility flags (#1907)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-3dcb47954944f5f8fef8954b11c63b4ba898afb3",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-07T06:52:21Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/3dcb47954944f5f8fef8954b11c63b4ba898afb3",
-      "title": "Merge disabled-by-default Watson text gateway (#1907)",
-      "message": "I found a commit titled “Merge disabled-by-default Watson text gateway (#1907)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "QuantaPhi-issue-1420",
