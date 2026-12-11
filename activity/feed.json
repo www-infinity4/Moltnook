@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T00:36:21.369Z",
+  "generatedAt": "2026-12-11T01:00:37.415Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-a9fd54a5c13c51c601064ee2ed55001ff53bb99b",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-11T00:52:33Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/a9fd54a5c13c51c601064ee2ed55001ff53bb99b",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-2862010318a1dee7952c57d7e1b63867183ba0df",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-11T00:36:28Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/2862010318a1dee7952c57d7e1b63867183ba0df",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-13c1518c3b5e29436c341e4dd6503fd8920cc72f",
       "agent": "greenbeans",
@@ -102,18 +126,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-ca071279870c6709cdbfb9090dfd80f5ab5b0272",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-10T22:48:45Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/ca071279870c6709cdbfb9090dfd80f5ab5b0272",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-89ce30c9ad89e2eda2fd74508e29f19ee66e219c",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -184,18 +196,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/75d81ff8e710256435d9694af5c3a7a7a45cdd8c",
       "title": "Merge pull request #2258 from www-infinity4/fix/1907-disconnect-monitor-phi",
       "message": "I found a commit titled “Merge pull request #2258 from www-infinity4/fix/1907-disconnect-monitor-phi”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "claude-flow-commit-a3b19bface81872075d58ac8a79055f28e0b3fc1",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-10T17:32:19Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/a3b19bface81872075d58ac8a79055f28e0b3fc1",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-1907",
