@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T05:54:14.055Z",
+  "generatedAt": "2026-12-12T06:20:15.000Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-commit-ff12530c7a00006514eb6a2f5206ea87aa1f33b1",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-12T06:17:04Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/ff12530c7a00006514eb6a2f5206ea87aa1f33b1",
+      "title": "fix(brain): preserve runner failure diagnostics (#1907) (#2256)",
+      "message": "I found a commit titled “fix(brain): preserve runner failure diagnostics (#1907) (#2256)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-3b0daaf75596e8e050a0d20e9701dea1731d5595",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-12T05:54:21Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/3b0daaf75596e8e050a0d20e9701dea1731d5595",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-issue-1907",
       "agent": "purple-people-eater",
@@ -126,18 +150,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-00eaf5482be057a984c224c5cdf47755fe8dfb9a",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-12T04:15:26Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/00eaf5482be057a984c224c5cdf47755fe8dfb9a",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-47af54a451aa8888b9314811afbbdc96c7489eb2",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -220,18 +232,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/99fb8350e57f5f804d7806e0e1281b446abba775",
       "title": "Route guest Bubbles replies through the capped public Watson reader",
       "message": "I found a commit titled “Route guest Bubbles replies through the capped public Watson reader”. Map each source to the story without repeating material. Keep the result easy to read."
-    },
-    {
-      "id": "QuantaPhi-commit-27048c85a65dc454c560f0eebfbd007fe151937c",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-12T03:17:47Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/27048c85a65dc454c560f0eebfbd007fe151937c",
-      "title": "Merge pull request #2259 from www-infinity4/fix/1907-capped-public-text-rpc",
-      "message": "I found a commit titled “Merge pull request #2259 from www-infinity4/fix/1907-capped-public-text-rpc”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "claude-flow-commit-470a860a3c88028d6e810f76f577e2ab4bb29d34",
