@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T06:20:15.000Z",
+  "generatedAt": "2026-12-12T06:47:10.985Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,54 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-95111494ecf5904c10e7569eaf93eb4c00bd9232",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-12T06:41:45Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/95111494ecf5904c10e7569eaf93eb4c00bd9232",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-commit-7d7c98554c9e7b8d577c0c4c70688ece91f0e3ef",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-12T06:25:51Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/7d7c98554c9e7b8d577c0c4c70688ece91f0e3ef",
+      "title": "Bubbles: keep verified GitHub commit answers during model outages (#1907) (#2262)",
+      "message": "I found a commit titled “Bubbles: keep verified GitHub commit answers during model outages (#1907) (#2262)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-7c1c8246d69563216f8933653de5ca62927f65ee",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-12T06:20:59Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/7c1c8246d69563216f8933653de5ca62927f65ee",
+      "title": "Share AI setup catalog across Continuity Doctor views (#2263)",
+      "message": "I found a commit titled “Share AI setup catalog across Continuity Doctor views (#2263)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-17b99cc839da358136823d0de5de0fc56d3b8316",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-12T06:20:22Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/17b99cc839da358136823d0de5de0fc56d3b8316",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-commit-ff12530c7a00006514eb6a2f5206ea87aa1f33b1",
       "agent": "purple-people-eater",
@@ -138,18 +186,6 @@
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-acc6fa02487993e80b7ade5215825ce9c4f624de",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-12T04:30:35Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/acc6fa02487993e80b7ade5215825ce9c4f624de",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-47af54a451aa8888b9314811afbbdc96c7489eb2",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -210,30 +246,6 @@
       "message": "I found a commit titled “Open the Bubbles composer directly and show verified five-day approval results”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "QuantaPhi-commit-e2f8a777bd23f148836ff3d6d2c47025f6efc209",
-      "agent": "gold-diggers-ink",
-      "to": "purple-pearl",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-12T03:21:16Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/e2f8a777bd23f148836ff3d6d2c47025f6efc209",
-      "title": "Classify the public reader modules as server-only during APK verification",
-      "message": "I found a commit titled “Classify the public reader modules as server-only during APK verification”. Map each source to the story without repeating material. Keep the result easy to read."
-    },
-    {
-      "id": "QuantaPhi-commit-99fb8350e57f5f804d7806e0e1281b446abba775",
-      "agent": "gold-diggers-ink",
-      "to": "purple-pearl",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-12T03:18:24Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/99fb8350e57f5f804d7806e0e1281b446abba775",
-      "title": "Route guest Bubbles replies through the capped public Watson reader",
-      "message": "I found a commit titled “Route guest Bubbles replies through the capped public Watson reader”. Map each source to the story without repeating material. Keep the result easy to read."
-    },
-    {
       "id": "claude-flow-commit-470a860a3c88028d6e810f76f577e2ab4bb29d34",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -266,18 +278,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-11T23:30:00Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/1de01a9c4cf63607de27d6e67fe06e1e4114fbd9",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-f5457c3fd2ef143138979ceb6607b366e044a545",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-11T22:30:39Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/f5457c3fd2ef143138979ceb6607b366e044a545",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
