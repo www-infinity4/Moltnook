@@ -107,11 +107,15 @@ async function main(){
   report.results.push(result);
   console.log('BUBBLES_CHAT_QA '+JSON.stringify(result));
  }
+ // A rerun can replay expired signed results. Keep failures visible and distinguish them from fresh answers.
+ report.expiredResults=report.results.filter(x=>x.error==='signed_assist_http_410_assist_result_expired').length;
+ report.plannerFailures=report.results.filter(x=>x.receipt?.tool==='agent.read_sequence'&&x.receipt.status==='failed')
+  .map(x=>({name:x.name,reason:['planner_rate_limited','planner_denied','planner_timeout','planner_unavailable','invalid_read_plan','empty_read_plan'].includes(x.receipt.stopReason)?x.receipt.stopReason:'unspecified'}));
  report.completed=report.results.filter(x=>x.complete).length;
  report.qualityFlags=report.results.filter(x=>x.hasRawToolDraft||x.hasUnprovenTap||x.claimedUnverifiedDeviceExecution||x.retainedLocations===false||x.twoRealSources===false||x.synthesizedResearch===false||x.honestResearch===false||x.onlySearchExcerpts===true||x.actualRuntimeInventory===false||x.actualMultiRead===false||x.actualSearchTool===false||x.actualWeatherTool===false||x.actualPublicPageRead===false||x.realCommitRead===false||!x.complete).map(x=>x.name);
  await mkdir('repository-receipts',{recursive:true});
  await writeFile('repository-receipts/bubbles-signed-chat-acceptance.json',JSON.stringify(report,null,2)+'\n');
- console.log('BUBBLES_CHAT_QA_SUMMARY '+JSON.stringify({completed:report.completed,total:prompts.length,qualityFlags:report.qualityFlags,ownerUiVerified:false,androidVerified:false}));
+ console.log('BUBBLES_CHAT_QA_SUMMARY '+JSON.stringify({expiredResults:report.expiredResults,plannerFailures:report.plannerFailures,completed:report.completed,total:prompts.length,qualityFlags:report.qualityFlags,ownerUiVerified:false,androidVerified:false}));
  if(report.completed!==prompts.length||report.qualityFlags.length)process.exitCode=1;
 }
 main().catch(e=>{console.error('BUBBLES_CHAT_QA_FATAL '+clean(e.message,200));process.exitCode=1;});
