@@ -111,7 +111,7 @@ async function main(){
  // A rerun can replay expired signed results. Keep failures visible and distinguish them from fresh answers.
  report.expiredResults=report.results.filter(x=>x.error==='signed_assist_http_410_assist_result_expired').length;
  report.plannerFailures=report.results.filter(x=>x.receipt?.tool==='agent.read_sequence'&&x.receipt.status==='failed')
-  .map(x=>({name:x.name,reason:['planner_rate_limited','planner_denied','planner_timeout','planner_unavailable','invalid_read_plan','empty_read_plan'].includes(x.receipt.stopReason)?x.receipt.stopReason:'unspecified'}));
+  .map(x=>({name:x.name,reason:['planner_rate_limited','planner_application_budget','planner_daily_allocation','planner_denied','planner_timeout','planner_unavailable','invalid_read_plan','empty_read_plan'].includes(x.receipt.stopReason)?x.receipt.stopReason:'unspecified'}));
  report.completed=report.results.filter(x=>x.complete).length;
  report.qualityFlags=report.results.filter(x=>x.hasRawToolDraft||x.hasUnprovenTap||x.claimedUnverifiedDeviceExecution||x.retainedLocations===false||x.twoRealSources===false||x.synthesizedResearch===false||x.honestResearch===false||x.onlySearchExcerpts===true||x.actualRuntimeInventory===false||x.actualMultiRead===false||x.actualSearchTool===false||x.actualWeatherTool===false||x.actualPublicPageRead===false||x.realCommitRead===false||!x.complete).map(x=>x.name);
  await mkdir('repository-receipts',{recursive:true});
