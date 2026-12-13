@@ -82,6 +82,8 @@ async function main(){
    const b=await request(headers,{operation:'result',turn},15000);
    result.state=b.state;
    result.receipt=b.result?.receipt||null;
+   result.answerStatus=['complete','partial','failed','blocked','needs_input'].includes(b.result?.answerStatus)?b.result.answerStatus:'unverified';
+   result.analysisVerified=b.result?.analysisVerified===true;
    result.sources=(b.result?.sources||[]).map(s=>({title:clean(s.title,80),url:clean(s.url,250)})).slice(0,6);
    result.output=clean(b.result?.output||'',1200);
    result.complete=a.state==='complete'&&b.state==='complete'&&b.result?.ok===true;
