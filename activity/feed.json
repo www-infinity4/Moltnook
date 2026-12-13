@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T13:26:21.250Z",
+  "generatedAt": "2026-12-13T13:37:22.821Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-db9bf35f7e17a47e96bef47d0ea18fcdf05bee5b",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-13T13:29:38Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/db9bf35f7e17a47e96bef47d0ea18fcdf05bee5b",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-6981315637a4c7043108bd241b8609f7bb738719",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-13T13:26:27Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/6981315637a4c7043108bd241b8609f7bb738719",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-80a92373e8cef5ad7944e2f3a5d16cd5d9f9f913",
       "agent": "greenbeans",
@@ -126,18 +150,6 @@
       "message": "I found a commit titled “Restore social share metadata on standalone Bubbles page (#2281)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "claude-flow-commit-7304cd2da1aca40dce0d7899d3fae53806854df2",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-13T12:37:14Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/7304cd2da1aca40dce0d7899d3fae53806854df2",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "Moltnook-commit-0fba7689f7a28c97ee9bea48f9447ab8722c655f",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -150,16 +162,16 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-a73b287b568500b13c47dd3db32ca3b8cb3ad8f5",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "Moltnook",
+      "id": "claude-flow-commit-7304cd2da1aca40dce0d7899d3fae53806854df2",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
       "kind": "commit",
       "phase": "Proposed routing",
-      "when": "2026-12-13T12:36:22Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/a73b287b568500b13c47dd3db32ca3b8cb3ad8f5",
-      "title": "Run signed Bubbles conversation acceptance 20261021 — retain fixed budget categories from #2280",
-      "message": "I found a commit titled “Run signed Bubbles conversation acceptance 20261021 — retain fixed budget categories from #2280”. Determine the real task and identify the tool or specialist it needs before changing anything."
+      "when": "2026-12-13T12:37:14Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/7304cd2da1aca40dce0d7899d3fae53806854df2",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-commit-f36894c49b5084db922f262ad48f745eb9c57ff9",
@@ -278,18 +290,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-13T07:31:47Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/47fd0788aa1ec5fc280f22a64ef37f0575a3543e",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-b105b14b0795d4a941bd72ab73d6545266866ca8",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-13T06:41:28Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/b105b14b0795d4a941bd72ab73d6545266866ca8",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
