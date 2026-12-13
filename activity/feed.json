@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T12:58:32.090Z",
+  "generatedAt": "2026-12-13T13:14:02.643Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-commit-c95e8f2088ec25e0280efc3d78c89f6b7f1ba4d9",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-13T13:03:09Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/c95e8f2088ec25e0280efc3d78c89f6b7f1ba4d9",
+      "title": "Verify Brain migration metadata before accepting a staging receipt (#2284)",
+      "message": "I found a commit titled “Verify Brain migration metadata before accepting a staging receipt (#2284)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-95aa7501b11f003ba9566168de22218d238a48fe",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-13T12:58:38Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/95aa7501b11f003ba9566168de22218d238a48fe",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-1fc9669d1f7595115445a5891fbc9a3169997b60",
       "agent": "purple-people-eater",
@@ -90,18 +114,6 @@
       "message": "I found a commit titled “Restore social share metadata on standalone Bubbles page (#2281)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "Moltnook-commit-0fba7689f7a28c97ee9bea48f9447ab8722c655f",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-13T12:37:14Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/0fba7689f7a28c97ee9bea48f9447ab8722c655f",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-7304cd2da1aca40dce0d7899d3fae53806854df2",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -112,6 +124,18 @@
       "url": "https://github.com/www-infinity4/claude-flow/commit/7304cd2da1aca40dce0d7899d3fae53806854df2",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-0fba7689f7a28c97ee9bea48f9447ab8722c655f",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-13T12:37:14Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/0fba7689f7a28c97ee9bea48f9447ab8722c655f",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "Moltnook-commit-a73b287b568500b13c47dd3db32ca3b8cb3ad8f5",
@@ -172,30 +196,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/1af2fb16febe57422999ff0cc69df3d8c6eb12d2",
       "title": "Keep Android activity and execution receipts out of the message composer (#2277)",
       "message": "I found a commit titled “Keep Android activity and execution receipts out of the message composer (#2277)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-d8339df08b8128e39a6b3e1bd1f307b606c94bb1",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-13T12:30:26Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/d8339df08b8128e39a6b3e1bd1f307b606c94bb1",
-      "title": "Keep owner-page heartbeat active during a pending Bubbles reply (#2279)",
-      "message": "I found a commit titled “Keep owner-page heartbeat active during a pending Bubbles reply (#2279)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "Moltnook-commit-0920a2beec759b50893851afaf397faed721860e",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-13T12:23:56Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/0920a2beec759b50893851afaf397faed721860e",
-      "title": "Run signed Bubbles conversation acceptance 20261021 — distinguish expired results and planner failures after QuantaPhi #2276",
-      "message": "I found a commit titled “Run signed Bubbles conversation acceptance 20261021 — distinguish expired results and planner failures after QuantaPhi #2276”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "claude-flow-commit-4bea26601599c7c8200be05fd458815cb0593947",
