@@ -82,6 +82,14 @@ async function main(){
    const b=await request(headers,{operation:'result',turn},15000);
    result.state=b.state;
    result.receipt=b.result?.receipt||null;
+   if(p.name==='source_research'){
+    const hosts=new Set();
+    for(const source of b.result?.sources||[]){
+     try{const u=new URL(source.url);if(u.protocol==='https:')hosts.add(u.hostname.replace(/^www\./,''));}catch{}
+    }
+    result.distinctSourceHosts=hosts.size;
+    result.verifiedPageEvidence=result.receipt?.sourceReadVerified===true;
+   }
    result.answerStatus=['complete','partial','failed','blocked','needs_input'].includes(b.result?.answerStatus)?b.result.answerStatus:'unverified';
    result.analysisVerified=b.result?.analysisVerified===true;
    result.sources=(b.result?.sources||[]).map(s=>({title:clean(s.title,80),url:clean(s.url,250)})).slice(0,6);
