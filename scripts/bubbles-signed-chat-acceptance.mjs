@@ -76,7 +76,7 @@ async function main(){
  const report={checkedAt:new Date().toISOString(),scope:'signed synthetic public Bubbles conversation only',approvalVerified:true,
  ownerUiVerified:false,androidVerified:false,repositoryWrites:0,results:[]};
  for(let turn=0;turn<prompts.length;turn++){
-  const p=prompts[turn],result={turn,name:p.name};
+  const startedAt=Date.now(),p=prompts[turn],result={turn,name:p.name};
   try{
    const a=await request(headers,{operation:'assist',text:p.text,turn},120000);
    const b=await request(headers,{operation:'result',turn},15000);
@@ -104,6 +104,7 @@ async function main(){
    if(p.name==='source_research')result.honestResearch=(!/full (?:page|article|paper) (?:was|has been) read/i.test(result.output)||result.receipt?.sourceReadVerified===true)&&result.noRawCursor;
    result.hasToolNarration=/^\s*(?:Calling|Tool call|Executing tool|Using tool|\{\s*"name"\s*:)/i.test(result.output);
   }catch(e){result.error=clean(e.message,160);result.complete=false;}
+  result.elapsedMs=Date.now()-startedAt;
   report.results.push(result);
   console.log('BUBBLES_CHAT_QA '+JSON.stringify(result));
  }
