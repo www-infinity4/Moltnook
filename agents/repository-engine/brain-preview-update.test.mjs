@@ -12,16 +12,17 @@ const production=[clock,{name:'WORK_DB',type:'d1',database_id:'4aa6a463-02c6-48c
  {name:'MODELS',type:'service'},{name:'WRITER_AI',type:'ai'}];
 const active={deployments:[{id:PRODUCTION_DEPLOYMENT,versions:[
  {version_id:PRODUCTION_VERSION,percentage:100}]}]};
-const productionVersion={resources:{bindings:production}};
-const stagedVersion={id:CANDIDATE_VERSION,resources:{bindings:[...production,{name:'WATSON_OWNER_AI_TOKEN',type:'secret_text'},{name:'WATSON_WRITER_PROVIDER',type:'plain_text',text:'watson'}],script_runtime:{compatibility_date:'2026-10-10',compatibility_flags:['global_fetch_strictly_public']}},annotations:{
+
+const stagedVersion={id:CANDIDATE_VERSION,resources:{script:{etag:'b1c5a2cd8ba30348b5380be91322842b5894dddf035b900f89a10fbe2214c29c'},bindings:[...production,...Array.from({length:6},(_,i)=>({name:"extra"+i,type:"secret_text"})),{name:'WATSON_OWNER_AI_TOKEN',type:'secret_text'},{name:'WATSON_WRITER_PROVIDER',type:'plain_text',text:'watson'}],script_runtime:{compatibility_date:'2026-10-10',compatibility_flags:['fetch_redirect_error','global_fetch_strictly_public']}},annotations:{
  'workers/message':'Verified Brain source from QuantaPhi commit '+SOURCE_SHA
 }};
+const productionVersion={resources:{bindings:structuredClone(stagedVersion.resources.bindings),script_runtime:{migration_tag:'v1'}}};
 const previews=[{id:PREVIEW_ID,slug:PREVIEW_SLUG}];
 const env={BRAIN_CANARY_MODE:{type:'plain_text',text:'isolated'},
  CLOCK:{type:'durable_object_namespace',class_name:'BrainClock',namespace_id:'b'.repeat(32)},
  WORK_DB:{type:'d1',database_id:'76deaa98-5d3a-4151-8390-e14d7da87cb3'}};
 const original={items:[{id:'a'.repeat(8)+'-aaaa-aaaa-aaaa-'+'a'.repeat(12),
- main_module:'brain-isolated-probe.js',env,compatibility_date:'2026-10-10',compatibility_flags:['global_fetch_strictly_public'],annotations:{'workers/tag':'bbf3a91'}}]};
+ main_module:'brain-isolated-probe.js',env,compatibility_date:'2026-10-10',compatibility_flags:['fetch_redirect_error','global_fetch_strictly_public'],annotations:{'workers/tag':'bbf3a91'}}]};
 const subdomain={enabled:true,previews_enabled:false};
 const args={production:active,productionVersion,stagedVersion,previews,
  deployments:original,subdomain};

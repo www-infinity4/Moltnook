@@ -6,10 +6,10 @@
 import {readFileSync} from 'node:fs';
 import {pathToFileURL} from 'node:url';
 
-export const PRODUCTION_DEPLOYMENT='fc5d8253-d604-4226-bd5f-28bc3f083774';
-export const PRODUCTION_VERSION='ef2aefce-3068-486c-a300-a61b7133f150';
-export const CANDIDATE_VERSION='63c87dd9-626d-45b4-a620-45afd836bde0';
-export const SOURCE_SHA='dbf89c67c65b1c24af337dfe2548c0fac7dc90d7';
+export const PRODUCTION_DEPLOYMENT='ab70a0cb-e9d1-4871-b179-450a39ace452';
+export const PRODUCTION_VERSION='63c87dd9-626d-45b4-a620-45afd836bde0';
+export const CANDIDATE_VERSION='bcaf444b-f414-4a3a-9665-8ebabd1d1f6a';
+export const SOURCE_SHA='ba4c34d800b01144b984585d51702f700ec0edc5';
 export const PREVIEW_SLUG='brain-candidate-26518e96';
 export const PREVIEW_ID='b5ad542188964721a0ab59319c1f0b3a';
 const ACCOUNT='ef25728c096c6ba92cf510caa2058003';
@@ -32,21 +32,22 @@ export function checkPreviewPatchPreflight({production,productionVersion,stagedV
  const prodBindings=productionVersion?.resources?.bindings||[];
  const candidateBindings=stagedVersion?.resources?.bindings||[];
  if(!Array.isArray(prodBindings)||!Array.isArray(candidateBindings)||
-    prodBindings.length+2!==candidateBindings.length||
+    prodBindings.length!==15||prodBindings.length!==candidateBindings.length||
     new Set(prodBindings.map(b=>b.name)).size!==prodBindings.length||
     new Set(candidateBindings.map(b=>b.name)).size!==candidateBindings.length||
-    prodBindings.some(b=>['WATSON_OWNER_AI_TOKEN','WATSON_WRITER_PROVIDER'].includes(b.name))||
+    productionVersion.resources.script_runtime?.migration_tag!=='v1'||
     !candidateBindings.some(b=>b.name==='WATSON_OWNER_AI_TOKEN'&&b.type==='secret_text'&&Object.keys(b).length===2)||
     !candidateBindings.some(b=>b.name==='WATSON_WRITER_PROVIDER'&&b.type==='plain_text'&&b.text==='watson'&&Object.keys(b).length===3)||
     prodBindings.some(a=>JSON.stringify(a)!==
       JSON.stringify(candidateBindings.find(b=>b.name===a.name))))
   throw Error('staged_worker_binding_parity_failed');
  if(stagedVersion?.id!==CANDIDATE_VERSION||
+    stagedVersion.resources.script?.etag!=='b1c5a2cd8ba30348b5380be91322842b5894dddf035b900f89a10fbe2214c29c'||
     !String(stagedVersion.annotations?.['workers/message']||'').includes(SOURCE_SHA))
   throw Error('staged_source_commit_unverified');
  const runtime=stagedVersion?.resources?.script_runtime;
  if(runtime?.compatibility_date!=='2026-10-10'||
-   JSON.stringify([...(runtime?.compatibility_flags||[])].sort())!==JSON.stringify(['global_fetch_strictly_public']))
+   JSON.stringify([...(runtime?.compatibility_flags||[])].sort())!==JSON.stringify(['fetch_redirect_error','global_fetch_strictly_public']))
   throw Error('staged_consent_routing_runtime_unverified');
  const productionClock=prodBindings.find(b=>b.name==='CLOCK');
  const productionD1=prodBindings.find(b=>b.name==='WORK_DB');
@@ -59,7 +60,7 @@ export function checkPreviewPatchPreflight({production,productionVersion,stagedV
  const list=deployments?.items||deployments;
  const latest=Array.isArray(list)?list[0]:null,env=latest?.env||{};
  if(!latest||latest.main_module!==candidateName||
-   !['bbf3a91','19510f5','ca40684','92c0e39','0206dba','715b0ef','c59d465','609ae96','acfd3c9','d8a8893',SOURCE_SHA.slice(0,7)].includes(latest.annotations?.['workers/tag'])||
+   !['bbf3a91','19510f5','ca40684','92c0e39','0206dba','715b0ef','c59d465','609ae96','acfd3c9','d8a8893','dbf89c6',SOURCE_SHA.slice(0,7)].includes(latest.annotations?.['workers/tag'])||
    JSON.stringify(Object.keys(env).sort())!==
      JSON.stringify(['BRAIN_CANARY_MODE','CLOCK','WORK_DB'])||
    env.BRAIN_CANARY_MODE?.text!=='isolated'||
@@ -81,7 +82,7 @@ export function buildPatch({js,sourceSha=SOURCE_SHA}){
    !js.includes('ownerBlockPreserved')||!js.includes('mergedSourceRecognized')||
    !js.includes('source_review_only')||!js.includes('runnerProgressVerified')||!js.includes('githubReadTransportVerified'))
   throw Error('bundled_synthetic_pink_probe_missing_or_invalid');
- return {compatibility_date:'2026-10-10',compatibility_flags:['global_fetch_strictly_public'],modules:[{name:candidateName,content_type:'application/javascript+module',
+ return {compatibility_date:'2026-10-10',compatibility_flags:['fetch_redirect_error','global_fetch_strictly_public'],modules:[{name:candidateName,content_type:'application/javascript+module',
    content_base64:Buffer.from(js,'utf8').toString('base64')}],
   annotations:{'workers/commit_sha':SOURCE_SHA,
    'workers/tag':SOURCE_SHA.slice(0,7),
@@ -95,7 +96,7 @@ export function assertUpdatedPreview({before,after,productionBefore,productionAf
    last.annotations?.['workers/commit_sha']!==SOURCE_SHA)
   throw Error('isolated_preview_update_source_missing');
  if(last.compatibility_date!=='2026-10-10'||
-    JSON.stringify([...(last.compatibility_flags||[])].sort())!==JSON.stringify(['global_fetch_strictly_public']))
+    JSON.stringify([...(last.compatibility_flags||[])].sort())!==JSON.stringify(['fetch_redirect_error','global_fetch_strictly_public']))
   throw Error('isolated_preview_runtime_flags_unverified');
  const prev=(before?.items||before||[])[0];
  if(prev?.id===last.id&&!(

@@ -91,7 +91,7 @@ async function run(mode,{request=fetch}={}){
  if(previewDeployment?.annotations?.['workers/tag']!==SOURCE_SHA.slice(0,7))
   throw Error('isolated_preview_source_version_not_updated');
  if(previewDeployment.compatibility_date!=='2026-10-10'||
-   JSON.stringify([...(previewDeployment.compatibility_flags||[])].sort())!==JSON.stringify(['global_fetch_strictly_public']))
+   JSON.stringify([...(previewDeployment.compatibility_flags||[])].sort())!==JSON.stringify(['fetch_redirect_error','global_fetch_strictly_public']))
   throw Error('isolated_preview_runtime_flags_unverified');
  const env=previewDeployment?.env||{};
  const required=Object.keys(env).sort();
