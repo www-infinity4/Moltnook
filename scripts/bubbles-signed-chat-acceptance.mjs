@@ -126,7 +126,8 @@ async function main(){
  report.qualityFlags=report.results.filter(x=>x.hasRawToolDraft||x.hasUnprovenTap||x.claimedUnverifiedDeviceExecution||x.retainedLocations===false||x.twoRealSources===false||x.synthesizedResearch===false||x.honestResearch===false||x.onlySearchExcerpts===true||x.actualRuntimeInventory===false||x.actualMultiRead===false||x.actualSearchTool===false||x.actualWeatherTool===false||x.actualPublicPageRead===false||x.realCommitRead===false||!x.complete).map(x=>x.name);
  await mkdir('repository-receipts',{recursive:true});
  await writeFile('repository-receipts/bubbles-signed-chat-acceptance.json',JSON.stringify(report,null,2)+'\n');
- console.log('BUBBLES_CHAT_QA_SUMMARY '+JSON.stringify({expiredResults:report.expiredResults,plannerFailures:report.plannerFailures,completed:report.completed,total:prompts.length,qualityFlags:report.qualityFlags,ownerUiVerified:false,androidVerified:false}));
+ const research=report.results.find(x=>x.name==='source_research');
+ console.log('BUBBLES_CHAT_QA_SUMMARY '+JSON.stringify({distinctSourceHosts:research?.distinctSourceHosts??null,verifiedPageEvidence:research?.verifiedPageEvidence===true,expiredResults:report.expiredResults,plannerFailures:report.plannerFailures,completed:report.completed,total:prompts.length,qualityFlags:report.qualityFlags,ownerUiVerified:false,androidVerified:false}));
  if(report.completed!==prompts.length||report.qualityFlags.length)process.exitCode=1;
 }
 main().catch(e=>{console.error('BUBBLES_CHAT_QA_FATAL '+clean(e.message,200));process.exitCode=1;});
