@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T05:32:41.743Z",
+  "generatedAt": "2026-12-15T05:47:15.263Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-48fd699bdd4ca99122f883a29d1cb5b86863eb7d",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-15T05:34:36Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/48fd699bdd4ca99122f883a29d1cb5b86863eb7d",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-ef7f456ab24903495d6e8df89c2b3b89ca711b99",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-15T05:32:48Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/ef7f456ab24903495d6e8df89c2b3b89ca711b99",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-04c257fc6c500ff3356a19c7685d89c5a39c2adc",
       "agent": "greenbeans",
@@ -102,18 +126,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-c87e31d238fa345af704a4ca34c5f59ac58af9ba",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-15T03:48:59Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/c87e31d238fa345af704a4ca34c5f59ac58af9ba",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-issue-1907",
       "agent": "purple-people-eater",
       "to": "bluth",
@@ -182,18 +194,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-14T22:31:02Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/78b230913e687c8f5ee6c1399674352d72e9da92",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-2556cbdff9ea328e37acc9abec7f1edfe1187971",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-14T21:29:35Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/2556cbdff9ea328e37acc9abec7f1edfe1187971",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
