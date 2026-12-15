@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T17:57:36.438Z",
+  "generatedAt": "2026-12-15T18:19:02.717Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,42 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-commit-be7ccf010aca71b0c729b9b9a22ff2de85c3407d",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-15T18:18:48Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/be7ccf010aca71b0c729b9b9a22ff2de85c3407d",
+      "title": "Brain: owner manual production deploy workflow (#2294)",
+      "message": "I found a commit titled “Brain: owner manual production deploy workflow (#2294)”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-commit-9964d35acd4f4281737e378f37201b67d95d3e30",
+      "agent": "pink-panther",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-15T18:12:48Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/9964d35acd4f4281737e378f37201b67d95d3e30",
+      "title": "Brain: surface real error detail on ticket/conversation failures (#2293)",
+      "message": "I found a commit titled “Brain: surface real error detail on ticket/conversation failures (#2293)”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
+    },
+    {
+      "id": "Moltnook-commit-8fbea9f7952cdb1e156529bd1d170b55a677646b",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-15T17:57:43Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/8fbea9f7952cdb1e156529bd1d170b55a677646b",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-commit-bf1a2ace74dd8c2f0c2bfe9e20d5bd57771b8e32",
       "agent": "purple-pearl",
@@ -150,18 +186,6 @@
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-fe38ca36d5351580c82d97fb8c205f7f9ef818a9",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-15T16:31:44Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/fe38ca36d5351580c82d97fb8c205f7f9ef818a9",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-5826d81acdeb15e1aca944c7cad05aa27c72f27f",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -292,30 +316,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/d87944137f23497b3d2df0271c4f10e2568b5d3d",
       "title": "Restore Infinity Studio navigation and keep creator videos visible during outages (#2287)",
       "message": "I found a commit titled “Restore Infinity Studio navigation and keep creator videos visible during outages (#2287)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-eb2ed6d4d792fe6d7079d574dacb971ec4f81aeb",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-14T03:35:05Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/eb2ed6d4d792fe6d7079d574dacb971ec4f81aeb",
-      "title": "Keep Bubbles greetings responsive and prevent duplicate errors above the Android keyboard (#2285)",
-      "message": "I found a commit titled “Keep Bubbles greetings responsive and prevent duplicate errors above the Android keyboard (#2285)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-ba4c34d800b01144b984585d51702f700ec0edc5",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-14T03:26:29Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/ba4c34d800b01144b984585d51702f700ec0edc5",
-      "title": "Stage Brain without repeating the verified v1 singleton creation (#2286)",
-      "message": "I found a commit titled “Stage Brain without repeating the verified v1 singleton creation (#2286)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "QuantaPhi-issue-2274",
