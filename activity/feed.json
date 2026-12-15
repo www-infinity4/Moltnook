@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T06:26:09.091Z",
+  "generatedAt": "2026-12-15T06:51:43.981Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-fc1e33cdc46ab2422bf33bf303d8c9c0fd8cc37a",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-15T06:45:26Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/fc1e33cdc46ab2422bf33bf303d8c9c0fd8cc37a",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-600b251759735f4f18210a3210fa5d0e3dfcaa73",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-15T06:26:15Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/600b251759735f4f18210a3210fa5d0e3dfcaa73",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-7d2340d51a217cfda9a10d02ad41a5d0734fd724",
       "agent": "greenbeans",
@@ -114,18 +138,6 @@
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-8898a50c832f4ab4622cfb8035cc95c609a9bd2b",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-15T04:35:47Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/8898a50c832f4ab4622cfb8035cc95c609a9bd2b",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-issue-1907",
       "agent": "purple-people-eater",
       "to": "bluth",
@@ -182,18 +194,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-14T23:30:07Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/fe54ca1d204267f6cdd4b5e1140dc9ba066f8cbe",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-78b230913e687c8f5ee6c1399674352d72e9da92",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-14T22:31:02Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/78b230913e687c8f5ee6c1399674352d72e9da92",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
