@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T12:28:10.750Z",
+  "generatedAt": "2026-12-17T12:37:46.853Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-b809cac99b739cbd80c7e7bd7aaae80f4bf44952",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-17T12:32:00Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/b809cac99b739cbd80c7e7bd7aaae80f4bf44952",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-428487bf2b6237628db4afde70156a6600b49925",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-17T12:28:18Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/428487bf2b6237628db4afde70156a6600b49925",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-6227d2212cd54d26c138286917b9cccb30701bd2",
       "agent": "greenbeans",
@@ -174,18 +198,6 @@
       "message": "I found a commit titled “Recover stalled Infinity Radio connections and add optional no-repeat shuffle (#2302)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "Moltnook-commit-ecaed5eee3753d2b84b27876b13af6ceba4d7e39",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-17T11:09:14Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/ecaed5eee3753d2b84b27876b13af6ceba4d7e39",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-issue-1923",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -314,18 +326,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-17T04:29:11Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/0f5c7e73f73f90303deebac84efa1e2fbb4ea124",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-1646c9e6660f0df65d608b1dfdd14ac6acbd7734",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-17T03:28:38Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/1646c9e6660f0df65d608b1dfdd14ac6acbd7734",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
