@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T09:25:25.920Z",
+  "generatedAt": "2026-12-18T09:36:47.801Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,42 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-6906d59c8129e758a18a05d5797923b9830b2328",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-18T09:28:21Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/6906d59c8129e758a18a05d5797923b9830b2328",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-commit-a26005dc9d5d4f19711e96b1d135e49576f4d08a",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-18T09:27:09Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/a26005dc9d5d4f19711e96b1d135e49576f4d08a",
+      "title": "Replace placeholder Quick Card pages with real pages (#2312)",
+      "message": "I found a commit titled “Replace placeholder Quick Card pages with real pages (#2312)”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "Moltnook-commit-0f96bd65c13a1fe2c735a9cdcf6c4abb5e688d8c",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-18T09:25:31Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/0f96bd65c13a1fe2c735a9cdcf6c4abb5e688d8c",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-d93e15f533e9a17410f8afd3f0ae9ae7e92df0c0",
       "agent": "greenbeans",
@@ -126,18 +162,6 @@
       "message": "I found a commit titled “Bubbles tools: owner manual deploy workflow for tracing (#2310)”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-4f1f9e4df019879ec96ac3cca951a446d639d114",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-18T07:57:00Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/4f1f9e4df019879ec96ac3cca951a446d639d114",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-commit-cf03ca927c88c544798ee3f76484cfd542ea080e",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -222,18 +246,6 @@
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "claude-flow-commit-55dce18f8ee17f2f120948f7dfc84b7c7f697b74",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-18T02:29:31Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/55dce18f8ee17f2f120948f7dfc84b7c7f697b74",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-issue-2274",
       "agent": "purple-people-eater",
       "to": "bluth",
@@ -304,18 +316,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/b01b8d60f5c713dacfbeca5c3fb5d835765ee9ee",
       "title": "Serve the verified 274-track fallback from QuantaPhi (#2304)",
       "message": "I found a commit titled “Serve the verified 274-track fallback from QuantaPhi (#2304)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-380ea9cbae4aead5d9c146d88f0e8d10b1ec25ad",
-      "agent": "gold-diggers-ink",
-      "to": "purple-pearl",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-17T11:15:52Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/380ea9cbae4aead5d9c146d88f0e8d10b1ec25ad",
-      "title": "Snap expanded phone cards while keeping long content scrollable (#2303)",
-      "message": "I found a commit titled “Snap expanded phone cards while keeping long content scrollable (#2303)”. Map each source to the story without repeating material. Keep the result easy to read."
     },
     {
       "id": "QuantaPhi-issue-1923",
