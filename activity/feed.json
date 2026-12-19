@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T16:18:45.454Z",
+  "generatedAt": "2026-12-19T16:27:43.049Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-issue-2336",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T16:26:25Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2336",
+      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
+      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "Moltnook-commit-fae5f80a77723f49117e124206c32fb8d42ad452",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T16:18:50Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/fae5f80a77723f49117e124206c32fb8d42ad452",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-b67aa08941156560f4c3eeaf0d1648d0ac045fe7",
       "agent": "greenbeans",
@@ -122,18 +146,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-19T15:17:21Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/5a02a9632976d52587d396952a8418b9b8737db3",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-61ad61c1e4fe12cb4d75a166e2fbf24047225973",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T15:08:06Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/61ad61c1e4fe12cb4d75a166e2fbf24047225973",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -364,18 +376,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/234081d88947276563eaa993fde404dd99f11f3b",
       "title": "Reconcile chat-first layout with v72 menu, recording and bottom Hide controls (#1231)",
       "message": "I found a commit titled “Reconcile chat-first layout with v72 menu, recording and bottom Hide controls (#1231)”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "QuantaPhi-issue-2327",
-      "agent": "purple-pearl",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T05:26:47Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2327",
-      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
-      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
     },
     {
       "id": "Bitcoin-Crusher-commit-f330b3e35a8b76c9fa36e005fabe3f1221ffdcc8",
