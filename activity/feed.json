@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T08:25:11.723Z",
+  "generatedAt": "2026-12-19T08:35:08.158Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-3125e400ebc265e0f37979f7f64ade86f12ed82a",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T08:28:46Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/3125e400ebc265e0f37979f7f64ade86f12ed82a",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-4a776d66782020547995772bd9df32f9e95235b5",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T08:25:17Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/4a776d66782020547995772bd9df32f9e95235b5",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-72a999120dc99a555b38c58520db831ef02e77e1",
       "agent": "greenbeans",
@@ -98,18 +122,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-19T07:11:27Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/81d1c15e2ab91ef48b89213170ec5240d63a70dd",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-26c359bfb5972879591c8d89a4932568de518a30",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T06:57:58Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/26c359bfb5972879591c8d89a4932568de518a30",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -220,18 +232,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2325",
       "title": "[Agent Job] Oracle reuse: upload → Moltnook",
       "message": "I found a issue titled “[Agent Job] Oracle reuse: upload → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "claude-flow-commit-3dbd988bb9ce56bd1d319d75495b450d85a58028",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T01:28:30Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/3dbd988bb9ce56bd1d319d75495b450d85a58028",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-2324",
