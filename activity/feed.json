@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T04:25:01.347Z",
+  "generatedAt": "2026-12-19T04:35:25.875Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,42 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-14a975f9872c37acfd21a8c997ef746ba93a826b",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T04:28:44Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/14a975f9872c37acfd21a8c997ef746ba93a826b",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-issue-2326",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T04:26:25Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2326",
+      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
+      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "Moltnook-commit-c278f69c061efc4c4d95efd340f4a825f1b2ad57",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T04:25:08Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/c278f69c061efc4c4d95efd340f4a825f1b2ad57",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-commit-56062e31c890518b3f2bcb2a7191c5f9e8d3314b",
       "agent": "purple-people-eater",
@@ -110,18 +146,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-19T03:10:48Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/401e0404e2f22376933b8f8911b6921663f0b6af",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-8ec7a42b0546446adeb580543ea9ac9521aa9c92",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T02:54:36Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/8ec7a42b0546446adeb580543ea9ac9521aa9c92",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -282,18 +306,6 @@
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "claude-flow-commit-1428e21e15c457a1c9ae264082f154325fb1e7b5",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-18T21:28:30Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/1428e21e15c457a1c9ae264082f154325fb1e7b5",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-issue-2274",
       "agent": "purple-people-eater",
       "to": "bluth",
@@ -364,18 +376,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/1915",
       "title": "[Continuity expansion] Infinity Music continuity and homepage carousel cleanup",
       "message": "I found a issue titled “[Continuity expansion] Infinity Music continuity and homepage carousel cleanup”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-issue-1603",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-17T11:17:05Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1603",
-      "title": "Fresh trending video documentary and TV discovery carousel",
-      "message": "I found a issue titled “Fresh trending video documentary and TV discovery carousel”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "Bitcoin-Crusher-commit-f330b3e35a8b76c9fa36e005fabe3f1221ffdcc8",
