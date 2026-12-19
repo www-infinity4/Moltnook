@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T14:25:53.221Z",
+  "generatedAt": "2026-12-19T14:35:38.472Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-f7b97311923751e46fdf6ebcf719e86fe0a2ba25",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T14:28:43Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/f7b97311923751e46fdf6ebcf719e86fe0a2ba25",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-dbd1a342db1e673264fba87c4d6da57cc2d19830",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T14:25:59Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/dbd1a342db1e673264fba87c4d6da57cc2d19830",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-issue-2274",
       "agent": "purple-people-eater",
@@ -122,18 +146,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-19T13:25:48Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/588878d324679f2a86d6f67e76ec5bac4cdb0e94",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-0d13281ba3f4cdec7725e133dd32f2213ec748b8",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T13:16:59Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/0d13281ba3f4cdec7725e133dd32f2213ec748b8",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -328,18 +340,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/234081d88947276563eaa993fde404dd99f11f3b",
       "title": "Reconcile chat-first layout with v72 menu, recording and bottom Hide controls (#1231)",
       "message": "I found a commit titled “Reconcile chat-first layout with v72 menu, recording and bottom Hide controls (#1231)”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "claude-flow-commit-19dfc4a2780a6f45b1871911588a509d64be5e98",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T07:28:47Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/19dfc4a2780a6f45b1871911588a509d64be5e98",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-2327",
