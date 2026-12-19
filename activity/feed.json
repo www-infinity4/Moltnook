@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T05:17:52.611Z",
+  "generatedAt": "2026-12-19T05:27:01.304Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-issue-2327",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "issue",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T05:26:47Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/issues/2327",
+      "title": "[Agent Job] Oracle reuse: observer → Moltnook",
+      "message": "I found a issue titled “[Agent Job] Oracle reuse: observer → Moltnook”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "Moltnook-commit-a990cd5275f8f3917a92a97d4b802a5bcc938150",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-19T05:17:57Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/a990cd5275f8f3917a92a97d4b802a5bcc938150",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-05c6725f97d68e8aa873b749ff0cb38e998af285",
       "agent": "greenbeans",
@@ -122,18 +146,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-19T04:10:56Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/9915ad0b8f80e3709d0d3d5af147d3fa0e440fc5",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-e8f11c6ae836092ba722665962d4b6ad35fad422",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-19T03:54:11Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/e8f11c6ae836092ba722665962d4b6ad35fad422",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -364,18 +376,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/1231",
       "title": "Bubbles + Android APK production readiness: unify chat, voice, identity, Brain and real-device acceptance",
       "message": "I found a issue titled “Bubbles + Android APK production readiness: unify chat, voice, identity, Brain and real-device acceptance”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-issue-1915",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "issue",
-      "phase": "Proposed routing",
-      "when": "2026-12-17T11:18:34Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/issues/1915",
-      "title": "[Continuity expansion] Infinity Music continuity and homepage carousel cleanup",
-      "message": "I found a issue titled “[Continuity expansion] Infinity Music continuity and homepage carousel cleanup”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "Bitcoin-Crusher-commit-f330b3e35a8b76c9fa36e005fabe3f1221ffdcc8",
