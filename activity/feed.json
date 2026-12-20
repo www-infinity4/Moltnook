@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T11:26:04.204Z",
+  "generatedAt": "2026-12-20T11:35:39.270Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-7b6eec1b6289b41d0f77ba85fe9584be17c528a1",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-20T11:28:40Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/7b6eec1b6289b41d0f77ba85fe9584be17c528a1",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-28df0a03d1ba9d3ef909329b7afff7b9bf4fe03a",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-20T11:26:09Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/28df0a03d1ba9d3ef909329b7afff7b9bf4fe03a",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "Moltnook-commit-b38164fa4ddf8abc467f34b2f13f49652c76858b",
       "agent": "greenbeans",
@@ -98,18 +122,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-20T10:26:09Z",
       "url": "https://github.com/www-infinity4/Moltnook/commit/062605298e3b81f31fd59683229ef9f7edf7248b",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-330220d009de6a0b77d6dcbb8fb001df9bfce737",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-20T10:17:26Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/330220d009de6a0b77d6dcbb8fb001df9bfce737",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -268,18 +280,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/9a99e051323d429585406fdc19a35fab70342f65",
       "title": "Merge pull request #1823 from www-infinity4/feat/x-spaces-post-lifecycle-1284-20261107",
       "message": "I found a commit titled “Merge pull request #1823 from www-infinity4/feat/x-spaces-post-lifecycle-1284-20261107”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "claude-flow-commit-375e1dcda26470991406d0ee9799732ea31f8ac0",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-20T04:28:32Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/375e1dcda26470991406d0ee9799732ea31f8ac0",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-2338",
