@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T02:36:02.416Z",
+  "generatedAt": "2026-12-23T09:06:00.735Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,42 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-commit-e7628dff38400a01e4a4e5765e632850d5dfbd95",
+      "agent": "purple-pearl",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-23T07:09:28Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/e7628dff38400a01e4a4e5765e632850d5dfbd95",
+      "title": "Wire local FlexSearch into Quick Card search",
+      "message": "I found a commit titled “Wire local FlexSearch into Quick Card search”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
+    },
+    {
+      "id": "claude-flow-commit-54ef5da3226e8eaa120bea93ca68639e866b1f2c",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-23T03:25:51Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/54ef5da3226e8eaa120bea93ca68639e866b1f2c",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-fb001a6cf8d311abf2547aadbe557e3ddf38418b",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-23T02:36:09Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/fb001a6cf8d311abf2547aadbe557e3ddf38418b",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-commit-a8dd1536164eca9dac1483d661a43c34809fa8a0",
       "agent": "purple-people-eater",
@@ -186,18 +222,6 @@
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
-      "id": "Moltnook-commit-ef7e901cfddcbbe0a61413dd02b61d072a0471b5",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-21T21:10:05Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/ef7e901cfddcbbe0a61413dd02b61d072a0471b5",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "claude-flow-commit-ea8f047e58f6ac04b7e9400ed69486e83bd213d9",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -218,18 +242,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-21T19:28:32Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/e9ea9fbdb250493b7ea935e1a18b9eee93f646c7",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-4f670d03218b2105c9faaafdab79c723ecaeac32",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-21T18:30:39Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/4f670d03218b2105c9faaafdab79c723ecaeac32",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
@@ -340,18 +352,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2349",
       "title": "[Agent Job] Oracle reuse: image → C13b0",
       "message": "I found a issue titled “[Agent Job] Oracle reuse: image → C13b0”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
-    },
-    {
-      "id": "QuantaPhi-commit-8c385fd7eb209245e7fcdf8d663d8f3e6bb2fd9b",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-21T02:52:36Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/8c385fd7eb209245e7fcdf8d663d8f3e6bb2fd9b",
-      "title": "Infinity Photos · Standalone local gallery and Android switch plan (#2348)",
-      "message": "I found a commit titled “Infinity Photos · Standalone local gallery and Android switch plan (#2348)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "QuantaPhi-issue-2343",
