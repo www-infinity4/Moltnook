@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T01:54:09.845Z",
+  "generatedAt": "2026-12-24T08:32:29.576Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,78 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-9fa45960b4db344010bd429a3a04d3e705fd2d6e",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-24T03:30:19Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/9fa45960b4db344010bd429a3a04d3e705fd2d6e",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-commit-8c4b49a631ffced05a6d85077f3695a382a0ced9",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-24T02:00:14Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/8c4b49a631ffced05a6d85077f3695a382a0ced9",
+      "title": "Merge pull request #2362 from www-infinity4/wire4-youtube-dec23",
+      "message": "I found a commit titled “Merge pull request #2362 from www-infinity4/wire4-youtube-dec23”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-ace349ff58a85d0ba24fb9bfb229566437e3c7fa",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-24T01:59:37Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/ace349ff58a85d0ba24fb9bfb229566437e3c7fa",
+      "title": "Merge pull request #2363 from www-infinity4/d1-local-sqlite-dec23",
+      "message": "I found a commit titled “Merge pull request #2363 from www-infinity4/d1-local-sqlite-dec23”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-45b966dad07223d095320a3e83aa41ddf80321e2",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-24T01:55:02Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/45b966dad07223d095320a3e83aa41ddf80321e2",
+      "title": "D1 local SQLite color-bot template (Kris Dec23, no Cloudflare)",
+      "message": "I found a commit titled “D1 local SQLite color-bot template (Kris Dec23, no Cloudflare)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-c177934fd2626562939299f0e4f912c6dcd366e1",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-24T01:54:38Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/c177934fd2626562939299f0e4f912c6dcd366e1",
+      "title": "lite-youtube facade adapter (Kris wire #4)",
+      "message": "I found a commit titled “lite-youtube facade adapter (Kris wire #4)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-2c72a950cd9cd7be6709da8d78ddc67a266700c8",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-24T01:54:15Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/2c72a950cd9cd7be6709da8d78ddc67a266700c8",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "QuantaPhi-commit-2e656c2a130032f2f316d3c1eaf47195ce8c9e4b",
       "agent": "purple-people-eater",
@@ -54,30 +126,6 @@
       "message": "I found a commit titled “Merge pull request #2360 from www-infinity4/mem0-brain-dec23”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "QuantaPhi-commit-1e9b08daa9d72f5f9b015312e44fac3d8174ba71",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-24T01:10:53Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/1e9b08daa9d72f5f9b015312e44fac3d8174ba71",
-      "title": "mem0 Brain memory adapter (Kris wire #2)",
-      "message": "I found a commit titled “mem0 Brain memory adapter (Kris wire #2)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-4ce8dabd8a0372b1ad13864570c0afca543784bc",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-24T01:09:31Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/4ce8dabd8a0372b1ad13864570c0afca543784bc",
-      "title": "Merge pull request #2359 from www-infinity4/flexsearch-quick-cards-dec23",
-      "message": "I found a commit titled “Merge pull request #2359 from www-infinity4/flexsearch-quick-cards-dec23”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
       "id": "claude-flow-commit-25423d0b6b899820c38ca4f829fed177b3b69718",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -100,18 +148,6 @@
       "url": "https://github.com/www-infinity4/Moltnook/commit/7074d7b80c5f2913f3422e5dbd7dd63e94978937",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "QuantaPhi-commit-b26cb5a90c2bf1b49013c3ec08fe0314fa81012f",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-23T20:07:44Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/b26cb5a90c2bf1b49013c3ec08fe0314fa81012f",
-      "title": "FlexSearch Quick Cards local discovery (Kris wire #1)",
-      "message": "I found a commit titled “FlexSearch Quick Cards local discovery (Kris wire #1)”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
       "id": "claude-flow-commit-f858479f9a940070ea782eb6f717c7c452b19507",
@@ -148,18 +184,6 @@
       "url": "https://github.com/www-infinity4/Moltnook/commit/c15b96f35c3b7f92f17a5da8afb51be193d4fcdd",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "QuantaPhi-commit-e7628dff38400a01e4a4e5765e632850d5dfbd95",
-      "agent": "purple-pearl",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-23T07:09:28Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/e7628dff38400a01e4a4e5765e632850d5dfbd95",
-      "title": "Wire local FlexSearch into Quick Card search",
-      "message": "I found a commit titled “Wire local FlexSearch into Quick Card search”. Use the Oracle Octaves controls consistently. Explain the user path before implementation."
     },
     {
       "id": "claude-flow-commit-54ef5da3226e8eaa120bea93ca68639e866b1f2c",
@@ -242,30 +266,6 @@
       "phase": "Proposed routing",
       "when": "2026-12-22T10:30:50Z",
       "url": "https://github.com/www-infinity4/claude-flow/commit/8bec2ff26f26497f309a2f3f248282f160b88dad",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-e40d995cbefe034df835855562d6aa8f33897df2",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-22T09:43:06Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/e40d995cbefe034df835855562d6aa8f33897df2",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-a8b922939af128f24ad2418447c59d842f3a27e2",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-22T02:45:23Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/a8b922939af128f24ad2418447c59d842f3a27e2",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
