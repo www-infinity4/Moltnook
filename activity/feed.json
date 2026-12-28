@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T00:01:48.927Z",
+  "generatedAt": "2026-12-28T06:12:38.480Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,78 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "QuantaPhi-commit-1011d3104efec8faf199c8a4c40a765ee0538412",
+      "agent": "pink-panther",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-28T02:43:52Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/1011d3104efec8faf199c8a4c40a765ee0538412",
+      "title": "Merge pull request #2395 from www-infinity4/indexxer-repair-dec27",
+      "message": "I found a commit titled “Merge pull request #2395 from www-infinity4/indexxer-repair-dec27”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
+    },
+    {
+      "id": "QuantaPhi-commit-51f77161d7f787d56827165bbb12474cca9a0d96",
+      "agent": "pink-panther",
+      "to": "greenbeans",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-28T02:25:14Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/51f77161d7f787d56827165bbb12474cca9a0d96",
+      "title": "Indexxer repair: atomic containment, Primary/Meta engines, 49 tests incl 10k randomized",
+      "message": "I found a commit titled “Indexxer repair: atomic containment, Primary/Meta engines, 49 tests incl 10k randomized”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
+    },
+    {
+      "id": "claude-flow-commit-f0e21d14236ae7359044abd0f5e25766f015ed75",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-28T02:14:15Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/f0e21d14236ae7359044abd0f5e25766f015ed75",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "QuantaPhi-commit-a374b181b52830de8d85f0d0d3272acb56b8debb",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-28T01:20:56Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/a374b181b52830de8d85f0d0d3272acb56b8debb",
+      "title": "Merge pull request #2394 from www-infinity4/omni-arms-dec27",
+      "message": "I found a commit titled “Merge pull request #2394 from www-infinity4/omni-arms-dec27”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "QuantaPhi-commit-8eacc4cd1d2ef24f71af53d9eaeeb4ef08a62952",
+      "agent": "purple-people-eater",
+      "to": "bluth",
+      "project": "QuantaPhi",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-28T01:18:16Z",
+      "url": "https://github.com/www-infinity4/QuantaPhi/commit/8eacc4cd1d2ef24f71af53d9eaeeb4ef08a62952",
+      "title": "Omni Arms: infinite building arms, cavity expands, Guido arm templates (offline, tests 13/13)",
+      "message": "I found a commit titled “Omni Arms: infinite building arms, cavity expands, Guido arm templates (offline, tests 13/13)”. Determine the real task and identify the tool or specialist it needs before changing anything."
+    },
+    {
+      "id": "Moltnook-commit-240e1fd62a97f43a693e2c327757b9de42184430",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-28T00:01:55Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/240e1fd62a97f43a693e2c327757b9de42184430",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "claude-flow-commit-aa5aab2815ce9cda10bcdf298d8e304c64de18c3",
       "agent": "greenbeans",
@@ -102,18 +174,6 @@
       "message": "I found a commit titled “Merge pull request #2392 from www-infinity4/archive-dec26-termux-399”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "QuantaPhi-commit-bad78476cf9dc1d77d66af12c5a849e9650e9406",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-27T15:13:57Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/bad78476cf9dc1d77d66af12c5a849e9650e9406",
-      "title": "Archive Dec 26 Termux scripts (scrubbed, 390 files)",
-      "message": "I found a commit titled “Archive Dec 26 Termux scripts (scrubbed, 390 files)”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
       "id": "claude-flow-commit-c1270ad116249a42c7dedbd751ccff9097b207ad",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -136,42 +196,6 @@
       "url": "https://github.com/www-infinity4/Moltnook/commit/8cae8ffe6c4b42db542831e6f439bdf6ec7539d2",
       "title": "Refresh verified Moltnook agent activity [skip ci]",
       "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "QuantaPhi-commit-f503b7061a41e665f09d87770c34e40d0456f284",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-27T04:09:29Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/f503b7061a41e665f09d87770c34e40d0456f284",
-      "title": "Merge pull request #2391 from www-infinity4/fix/2347-gallery-media-preview",
-      "message": "I found a commit titled “Merge pull request #2391 from www-infinity4/fix/2347-gallery-media-preview”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-207bf29df8b0908fa0fdb68b3fa760b12aa080da",
-      "agent": "purple-people-eater",
-      "to": "bluth",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-27T04:07:40Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/207bf29df8b0908fa0fdb68b3fa760b12aa080da",
-      "title": "fix(photos): recognize Android media with missing MIME metadata",
-      "message": "I found a commit titled “fix(photos): recognize Android media with missing MIME metadata”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "QuantaPhi-commit-49e752de80aeb20d0d8226d3be6a9cd4ec6ff461",
-      "agent": "pink-panther",
-      "to": "greenbeans",
-      "project": "QuantaPhi",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-27T03:58:09Z",
-      "url": "https://github.com/www-infinity4/QuantaPhi/commit/49e752de80aeb20d0d8226d3be6a9cd4ec6ff461",
-      "title": "Merge pull request #2390 from www-infinity4/fix/1921-bridge-error-recovery",
-      "message": "I found a commit titled “Merge pull request #2390 from www-infinity4/fix/1921-bridge-error-recovery”. Can we reproduce this and identify the affected commit? A fix needs a test and a release receipt."
     },
     {
       "id": "claude-flow-commit-abf658365872a1ac5f178e499221ab80ac8365ed",
@@ -256,30 +280,6 @@
       "url": "https://github.com/www-infinity4/claude-flow/commit/4615ea76593b3d59c78631d409a1f143f2570039",
       "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
       "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-14088a3e4af55fbc488979aced24efeb47718097",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-26T14:21:37Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/14088a3e4af55fbc488979aced24efeb47718097",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "Moltnook-commit-6d66423b4d484a37bbbb136d5b235e82acf41dfd",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-26T14:17:50Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/6d66423b4d484a37bbbb136d5b235e82acf41dfd",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-1603",
