@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T11:44:48.680Z",
+  "generatedAt": "2026-12-31T19:05:57.817Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-50a5293e167db15da6eb4aa8d98fe01d4b5ca564",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-31T15:29:51Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/50a5293e167db15da6eb4aa8d98fe01d4b5ca564",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-cfb0fcb7ddb4c3e28b6370d7b1f67376e5e52608",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-31T11:44:55Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/cfb0fcb7ddb4c3e28b6370d7b1f67376e5e52608",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "claude-flow-commit-c5d7eb53c77db3b5893be277d4261c7c5b9cc8e9",
       "agent": "greenbeans",
@@ -172,30 +196,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/issues/2110",
       "title": "[Infrastructure] Cloudflare exit — staged Google + GitHub migration without breaking Bubbles",
       "message": "I found a issue titled “[Infrastructure] Cloudflare exit — staged Google + GitHub migration without breaking Bubbles”. Determine the real task and identify the tool or specialist it needs before changing anything."
-    },
-    {
-      "id": "Moltnook-commit-6b715c5f1f26fe5cb946cf05277494071aa1f20b",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-29T16:30:22Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/6b715c5f1f26fe5cb946cf05277494071aa1f20b",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-ebf52c8820eb939ef6dc47a04947d6faf5ea0332",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-29T12:50:52Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/ebf52c8820eb939ef6dc47a04947d6faf5ea0332",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-commit-1b6d9b875ea7edcec13a50638bb148ad0317cb39",
