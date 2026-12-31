@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T03:49:51.066Z",
+  "generatedAt": "2026-12-31T11:44:48.680Z",
   "source": "public GitHub issue, pull request and commit metadata",
   "status": "automated evidence-bound handoffs; NOT proof of task execution",
   "projects": [
@@ -17,6 +17,30 @@
   ],
   "failures": [],
   "items": [
+    {
+      "id": "claude-flow-commit-c5d7eb53c77db3b5893be277d4261c7c5b9cc8e9",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "claude-flow",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-31T06:55:23Z",
+      "url": "https://github.com/www-infinity4/claude-flow/commit/c5d7eb53c77db3b5893be277d4261c7c5b9cc8e9",
+      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
+      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
+    {
+      "id": "Moltnook-commit-0202a9c26077312ed9234e82744803c01a12dffa",
+      "agent": "greenbeans",
+      "to": "pink-panther",
+      "project": "Moltnook",
+      "kind": "commit",
+      "phase": "Proposed routing",
+      "when": "2026-12-31T03:50:01Z",
+      "url": "https://github.com/www-infinity4/Moltnook/commit/0202a9c26077312ed9234e82744803c01a12dffa",
+      "title": "Refresh verified Moltnook agent activity [skip ci]",
+      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
+    },
     {
       "id": "claude-flow-commit-fd9060be9765f6349d7b3fcae5721a2472bfcac7",
       "agent": "greenbeans",
@@ -210,18 +234,6 @@
       "message": "I found a commit titled “Route local Bubbles answers through Indexxer and gate optional queued questions #2110”. Determine the real task and identify the tool or specialist it needs before changing anything."
     },
     {
-      "id": "Moltnook-commit-224fd5dac8772a0f45e50f49aabc686ed22afaa2",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "Moltnook",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-29T08:05:28Z",
-      "url": "https://github.com/www-infinity4/Moltnook/commit/224fd5dac8772a0f45e50f49aabc686ed22afaa2",
-      "title": "Refresh verified Moltnook agent activity [skip ci]",
-      "message": "I found a commit titled “Refresh verified Moltnook agent activity [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
       "id": "QuantaPhi-commit-ef5754b2fb0d9e2c35e1ec9abd391255fb5871a7",
       "agent": "greenbeans",
       "to": "pink-panther",
@@ -268,18 +280,6 @@
       "url": "https://github.com/www-infinity4/QuantaPhi/commit/b15dc9bc4f7f7fa30a066e0b47f3d35a1182b4b2",
       "title": "Build local phrase search with the original Bubbles color builder #2110",
       "message": "I found a commit titled “Build local phrase search with the original Bubbles color builder #2110”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
-    },
-    {
-      "id": "claude-flow-commit-01591e3f892052740e4bfc904c774eb8a4ace748",
-      "agent": "greenbeans",
-      "to": "pink-panther",
-      "project": "claude-flow",
-      "kind": "commit",
-      "phase": "Proposed routing",
-      "when": "2026-12-29T03:47:19Z",
-      "url": "https://github.com/www-infinity4/claude-flow/commit/01591e3f892052740e4bfc904c774eb8a4ace748",
-      "title": "Run read-only Phi agent tools and publish evidence receipts [skip ci]",
-      "message": "I found a commit titled “Run read-only Phi agent tools and publish evidence receipts [skip ci]”. Map dependencies and propose a testable change. Production work needs evidence and an authorized execution path."
     },
     {
       "id": "QuantaPhi-issue-1907",
